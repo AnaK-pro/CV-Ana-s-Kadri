@@ -91,3 +91,15 @@
         x0 = null;
     });
 })();
+
+// Bouton « Description » des fiches : déroule ou replie le texte et les points forts.
+document.addEventListener('click', (e) => {
+    const toggle = e.target.closest('.desc-toggle');
+    if (!toggle) return;
+    const details = toggle.nextElementSibling;
+    if (!details || !details.classList.contains('project-details')) return;
+    const ouvert = details.hasAttribute('hidden');
+    details.toggleAttribute('hidden', !ouvert);
+    toggle.setAttribute('aria-expanded', String(ouvert));
+    toggle.querySelector('.desc-toggle-label').textContent = ouvert ? 'Masquer la description' : 'Description';
+});

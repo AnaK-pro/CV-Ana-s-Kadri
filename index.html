@@ -278,7 +278,9 @@
                             <div class="project-meta"><span>2026 →</span><span>Projet à long terme · Raspberry Pi 5 + écran Raspberry Pi</span></div>
                             <h3 class="project-title">Zoubida</h3>
                             <p class="project-tagline">Une IA domestique, adaptée à chaque foyer, avec un visage 3D en hologramme.</p>
-                            <p class="project-description">
+                            <button type="button" class="desc-toggle" aria-expanded="false"><span class="desc-toggle-label">Description</span><span class="desc-toggle-arrow">▾</span></button>
+                            <div class="project-details" hidden>
+                                <p class="project-description">
                                 Elle tourne sur un Raspberry Pi 5 relié à l&#x27;écran officiel Raspberry Pi, posé dans la maison. Elle affiche l&#x27;heure, la météo, les passages STIB, les trains et l&#x27;actualité, et répond à la voix : transports, minuteurs, rappels de médicaments, devoirs guidés pas à pas. Elle reconnaît les visages en local, se souvient des personnes de la maison et passe toute seule sur des modèles locaux si Internet coupe. Objectif à long terme : en faire un produit commercialisable, qui s&#x27;adapte à chaque foyer.
                             </p>
                             <ul class="project-highlights">
@@ -286,6 +288,7 @@
                                 <li>Arrêts bruxellois compris en français et en néerlandais, même mal prononcés</li>
                                 <li>Coût de fonctionnement : 0 € (modèles open source)</li>
                             </ul>
+                            </div>
                             <div class="project-tech">
                                 <span class="tech-tag">Python</span>
                                 <span class="tech-tag">FastAPI</span>
@@ -321,7 +324,9 @@
                             <h3 class="project-title">GuitiDispatcher</h3>
                             <p class="project-tagline">L&#x27;agent qui trie les mails d&#x27;un secrétariat médical.</p>
                             <p class="project-client">Pour un centre médical pluridisciplinaire à Bruxelles</p>
-                            <p class="project-description">
+                            <button type="button" class="desc-toggle" aria-expanded="false"><span class="desc-toggle-label">Description</span><span class="desc-toggle-arrow">▾</span></button>
+                            <div class="project-details" hidden>
+                                <p class="project-description">
                                 Il surveille la boîte Microsoft 365 du secrétariat, transfère chaque mail au bon praticien, prévient le patient, propose et inscrit des rendez-vous dans les agendas Outlook, et relaie mot pour mot les réponses des praticiens. Des règles explicables, sans IA : en cas de doute, rien n&#x27;est envoyé et le secrétariat reprend la main.
                             </p>
                             <ul class="project-highlights">
@@ -329,6 +334,7 @@
                                 <li>Jamais de double envoi, même après une coupure</li>
                                 <li>212 tests automatiques sur une boîte Microsoft 365 simulée</li>
                             </ul>
+                            </div>
                             <div class="project-tech">
                                 <span class="tech-tag">Python</span>
                                 <span class="tech-tag">Flask</span>
@@ -361,7 +367,9 @@
                             <h3 class="project-title">GuitiCab</h3>
                             <p class="project-tagline">34 praticiens, 13 cabinets : le planning et les rétrocessions.</p>
                             <p class="project-client">Pour un centre médical pluridisciplinaire à Bruxelles</p>
-                            <p class="project-description">
+                            <button type="button" class="desc-toggle" aria-expanded="false"><span class="desc-toggle-label">Description</span><span class="desc-toggle-arrow">▾</span></button>
+                            <div class="project-details" hidden>
+                                <p class="project-description">
                                 Planning par cabinet, répartition automatique selon la spécialité, le matériel et les habitudes, demandes des praticiens et remplacements de dernière minute, espace personnel par lien, factures PDF de rétrocession et synchronisation avec les agendas Outlook dans les deux sens.
                             </p>
                             <ul class="project-highlights">
@@ -369,6 +377,7 @@
                                 <li>Outlook ⇄ planning synchronisés en moins d&#x27;une minute</li>
                                 <li>Double authentification, rôles et journal des modifications</li>
                             </ul>
+                            </div>
                             <div class="project-tech">
                                 <span class="tech-tag">Python</span>
                                 <span class="tech-tag">SQLite</span>
@@ -401,7 +410,9 @@
                             <h3 class="project-title">GuitiGyn</h3>
                             <p class="project-tagline">Le dossier gynécologique et le planning de grossesse.</p>
                             <p class="project-client">Pour un centre médical pluridisciplinaire à Bruxelles</p>
-                            <p class="project-description">
+                            <button type="button" class="desc-toggle" aria-expanded="false"><span class="desc-toggle-label">Description</span><span class="desc-toggle-arrow">▾</span></button>
+                            <div class="project-details" hidden>
+                                <p class="project-description">
                                 À partir de la date des dernières règles, l&#x27;application calcule le terme et propose les dix rendez-vous du suivi, aux bonnes semaines et aux heures libres du praticien. Résultats de laboratoire lus automatiquement, alertes (vaccins, rhésus…), rapports de consultation, facturation INAMI et feuille patiente en quatre langues.
                             </p>
                             <ul class="project-highlights">
@@ -409,6 +420,7 @@
                                 <li>Lecture de la carte d&#x27;identité belge (eID)</li>
                                 <li>Le secrétariat ne voit jamais le contenu médical</li>
                             </ul>
+                            </div>
                             <div class="project-tech">
                                 <span class="tech-tag">TypeScript</span>
                                 <span class="tech-tag">React</span>
@@ -442,7 +454,9 @@
                             <h3 class="project-title">GuitiPlan</h3>
                             <p class="project-tagline">Les horaires du personnel, et son portail.</p>
                             <p class="project-client">Pour un centre médical pluridisciplinaire à Bruxelles</p>
-                            <p class="project-description">
+                            <button type="button" class="desc-toggle" aria-expanded="false"><span class="desc-toggle-label">Description</span><span class="desc-toggle-arrow">▾</span></button>
+                            <div class="project-details" hidden>
+                                <p class="project-description">
                                 Le planning du mois se génère à partir des contrats, des disponibilités, des congés et des dentistes présents, avec les heures de contrat exactement respectées et les pauses décalées. Chaque secrétaire et assistante a son portail : planning, heures à confirmer, congés avec certificat, échanges entre collègues.
                             </p>
                             <ul class="project-highlights">
@@ -450,6 +464,7 @@
                                 <li>Échanges de prestations vérifiés des deux côtés</li>
                                 <li>Lien d&#x27;agenda pour téléphone et Outlook</li>
                             </ul>
+                            </div>
                             <div class="project-tech">
                                 <span class="tech-tag">TypeScript</span>
                                 <span class="tech-tag">React</span>
@@ -482,7 +497,9 @@
                             <h3 class="project-title">Guiti · sécurité</h3>
                             <p class="project-tagline">Le lanceur des applications, la sauvegarde chiffrée et le serveur.</p>
                             <p class="project-client">Pour un centre médical pluridisciplinaire à Bruxelles</p>
-                            <p class="project-description">
+                            <button type="button" class="desc-toggle" aria-expanded="false"><span class="desc-toggle-label">Description</span><span class="desc-toggle-arrow">▾</span></button>
+                            <div class="project-details" hidden>
+                                <p class="project-description">
                                 Une page d&#x27;accueil qui démarre et surveille les applications, un audit de sécurité suivi des corrections dans le code, une sauvegarde chiffrée que le serveur lui-même ne peut pas relire, un contrôle d&#x27;intégrité des programmes et des scripts qui préparent le serveur (pare-feu, droits, tâches planifiées).
                             </p>
                             <ul class="project-highlights">
@@ -490,6 +507,7 @@
                                 <li>Double authentification TOTP dans toutes les applications</li>
                                 <li>Contrôle d&#x27;intégrité SHA-256 des programmes</li>
                             </ul>
+                            </div>
                             <div class="project-tech">
                                 <span class="tech-tag">Python</span>
                                 <span class="tech-tag">Node.js (crypto)</span>

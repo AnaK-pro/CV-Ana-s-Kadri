@@ -1,5 +1,46 @@
 /* ===== Galeries du portfolio (captures et vidéos d'écran, avec explications) ===== */
 
+/* Bouton « Description » qui déroule le texte et les points forts (fiches plus compactes) */
+.desc-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin: 0.2rem 0 1rem;
+    padding: 0.55rem 0.9rem;
+    background: rgba(23, 205, 255, 0.06);
+    border: 1px solid rgba(23, 205, 255, 0.35);
+    border-radius: 8px;
+    color: var(--neon-cyan);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.82rem;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.desc-toggle:hover {
+    background: rgba(23, 205, 255, 0.15);
+    border-color: var(--neon-cyan);
+}
+
+.desc-toggle-arrow {
+    transition: transform 0.25s ease;
+}
+
+.desc-toggle[aria-expanded="true"] .desc-toggle-arrow {
+    transform: rotate(180deg);
+}
+
+.project-details[hidden] {
+    display: none;
+}
+
+.project-details .project-description {
+    margin-top: 0;
+}
+
+
 /* Couverture des fiches : capture d'écran cadrée sur le haut de l'application */
 .project-image.cover-shot {
     border: 0;
