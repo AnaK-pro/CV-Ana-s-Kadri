@@ -1,45 +1,52 @@
-/* ===== Sélecteur de langue FR / ENG (en haut à droite) ===== */
+/* ===== Sélecteur de langue FR / ENG (en haut à droite, sans cadre) ===== */
 .lang-switch {
     position: fixed;
     top: 16px;
-    right: 16px;
+    right: 18px;
     z-index: 10050;
     display: flex;
-    gap: 2px;
-    padding: 3px;
-    background: rgba(5, 5, 8, 0.85);
-    border: 1px solid var(--neon-cyan, #17cdff);
-    border-radius: 999px;
-    backdrop-filter: blur(6px);
-    box-shadow: 0 0 14px rgba(23, 205, 255, 0.35);
+    align-items: center;
+    gap: 6px;
+    background: none;
+    border: 0;
 }
 
 .lang-btn {
     font-family: 'Orbitron', sans-serif;
-    font-size: 0.78rem;
+    font-size: 0.82rem;
     letter-spacing: 0.06em;
-    padding: 5px 12px;
+    padding: 2px 4px;
     border: 0;
-    border-radius: 999px;
-    background: transparent;
-    color: var(--neon-cyan, #17cdff);
+    background: none;
+    /* blanc bleuté, lisible sur le fond sombre du site */
+    color: #cfe8ff;
     cursor: pointer;
-    transition: background 0.2s ease, color 0.2s ease;
-}
-
-.lang-btn.active {
-    background: var(--neon-cyan, #17cdff);
-    color: #05070d;
-    font-weight: 700;
+    text-shadow: 0 0 6px rgba(120, 190, 255, 0.35);
+    transition: color 0.2s ease, text-shadow 0.2s ease;
 }
 
 .lang-btn:not(.active):hover {
-    background: rgba(23, 205, 255, 0.18);
+    color: #ffffff;
+}
+
+.lang-btn.active {
+    color: #ffffff;
+    font-weight: 700;
+    text-shadow: 0 0 10px rgba(23, 205, 255, 0.9), 0 0 4px rgba(207, 232, 255, 0.8);
+}
+
+/* petit séparateur entre FR et ENG */
+.lang-btn + .lang-btn::before {
+    content: '|';
+    margin-right: 8px;
+    color: rgba(207, 232, 255, 0.4);
+    font-weight: 400;
+    text-shadow: none;
 }
 
 @media (max-width: 768px) {
-    .lang-switch { top: 10px; right: 10px; }
-    .lang-btn { padding: 4px 9px; font-size: 0.72rem; }
+    .lang-switch { top: 10px; right: 12px; }
+    .lang-btn { font-size: 0.76rem; }
 }
 
 /* ===== Galeries du portfolio (captures et vidéos d'écran, avec explications) ===== */
