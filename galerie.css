@@ -1,5 +1,18 @@
 /* ===== Galeries du portfolio (captures et vidéos d'écran, avec explications) ===== */
 
+/* Survol des fiches : effet adouci (sinon le texte devenait trop clair / illisible).
+   On garde un léger halo extérieur, mais on retire le voile cyan intérieur et on
+   calme la bordure dégradée animée. */
+.project-card.cyber-card:hover {
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45), 0 0 14px rgba(23, 205, 255, 0.18);
+}
+
+.project-card.cyber-card:hover .card-border {
+    opacity: 0.16;
+    animation: none;
+}
+
+
 /* Bouton « Description » qui déroule le texte et les points forts (fiches plus compactes) */
 .desc-toggle {
     display: flex;
