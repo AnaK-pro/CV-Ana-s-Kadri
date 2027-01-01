@@ -3,7 +3,8 @@
     position: fixed;
     top: 16px;
     right: 18px;
-    z-index: 10050;
+    /* sous la fenêtre de galerie (z-index 10002) pour ne jamais passer devant le bouton Fermer */
+    z-index: 9000;
     display: flex;
     align-items: center;
     gap: 6px;
