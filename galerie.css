@@ -1,14 +1,21 @@
 /* ===== Galeries du portfolio (captures et vidéos d'écran, avec explications) ===== */
 
-/* Survol des fiches : effet adouci (sinon le texte devenait trop clair / illisible).
-   On garde un léger halo extérieur, mais on retire le voile cyan intérieur et on
-   calme la bordure dégradée animée. */
+/* Survol des fiches : effet adouci (sinon le texte devenait illisible).
+   Le fond des fiches est semi-transparent : au survol, la bordure dégradée très
+   vive transparaissait à travers et éclaircissait tout le texte. On rend donc le
+   fond opaque au survol, on masque cette bordure, et on garde juste un léger
+   contour cyan et une ombre douce. */
+.project-card.cyber-card {
+    background: #12121f;
+}
+
 .project-card.cyber-card:hover {
-    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45), 0 0 14px rgba(23, 205, 255, 0.18);
+    border-color: rgba(23, 205, 255, 0.6);
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.5), 0 0 12px rgba(23, 205, 255, 0.15);
 }
 
 .project-card.cyber-card:hover .card-border {
-    opacity: 0.16;
+    opacity: 0;
     animation: none;
 }
 
