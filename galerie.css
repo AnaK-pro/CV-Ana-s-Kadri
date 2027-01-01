@@ -1,5 +1,12 @@
 /* ===== Galeries du portfolio (captures et vidéos d'écran, avec explications) ===== */
 
+/* Chaque fiche garde sa propre hauteur : ouvrir la description d'une fiche ne doit
+   pas allonger les autres. (Par défaut, une grille étire toutes les cases d'une même
+   ligne à la hauteur de la plus grande.) */
+.portfolio-grid {
+    align-items: start;
+}
+
 /* Survol des fiches : effet adouci (sinon le texte devenait illisible).
    Le fond des fiches est semi-transparent : au survol, la bordure dégradée très
    vive transparaissait à travers et éclaircissait tout le texte. On rend donc le
