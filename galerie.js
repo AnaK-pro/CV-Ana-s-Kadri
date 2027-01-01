@@ -48,6 +48,8 @@
         modal.classList.add('active');
         modal.setAttribute('aria-hidden', 'false');
         document.body.style.overflow = 'hidden';
+        const sw = document.querySelector('.lang-switch');
+        if (sw) sw.style.display = 'none';  // évite le conflit avec le bouton Fermer
         afficher(depart);
         el('gallery-close').focus();
     }
@@ -57,6 +59,8 @@
         modal.setAttribute('aria-hidden', 'true');
         document.body.style.overflow = '';
         stageImg.removeAttribute('src');
+        const sw = document.querySelector('.lang-switch');
+        if (sw) sw.style.display = '';
         if (retour) retour.focus();
     }
 

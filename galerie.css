@@ -49,6 +49,11 @@
     .lang-btn { font-size: 0.76rem; }
 }
 
+/* Galerie ouverte : on masque le sélecteur de langue pour ne pas gêner le bouton Fermer (×). */
+body:has(.gallery-modal.active) .lang-switch {
+    display: none;
+}
+
 /* ===== Galeries du portfolio (captures et vidéos d'écran, avec explications) ===== */
 
 /* Disposition « mur » (masonry) en colonnes CSS : les fiches se replacent toutes seules
