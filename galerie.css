@@ -1,3 +1,47 @@
+/* ===== Sélecteur de langue FR / ENG (en haut à droite) ===== */
+.lang-switch {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    z-index: 10050;
+    display: flex;
+    gap: 2px;
+    padding: 3px;
+    background: rgba(5, 5, 8, 0.85);
+    border: 1px solid var(--neon-cyan, #17cdff);
+    border-radius: 999px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 0 14px rgba(23, 205, 255, 0.35);
+}
+
+.lang-btn {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.78rem;
+    letter-spacing: 0.06em;
+    padding: 5px 12px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--neon-cyan, #17cdff);
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.lang-btn.active {
+    background: var(--neon-cyan, #17cdff);
+    color: #05070d;
+    font-weight: 700;
+}
+
+.lang-btn:not(.active):hover {
+    background: rgba(23, 205, 255, 0.18);
+}
+
+@media (max-width: 768px) {
+    .lang-switch { top: 10px; right: 10px; }
+    .lang-btn { padding: 4px 9px; font-size: 0.72rem; }
+}
+
 /* ===== Galeries du portfolio (captures et vidéos d'écran, avec explications) ===== */
 
 /* Disposition « mur » (masonry) en colonnes CSS : les fiches se replacent toutes seules

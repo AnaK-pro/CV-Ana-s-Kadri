@@ -11,6 +11,11 @@
 <body>
     <div class="scanline"></div>
 
+    <div class="lang-switch" role="group" aria-label="Langue / Language">
+        <button type="button" class="lang-btn active" data-lang="fr">FR</button>
+        <button type="button" class="lang-btn" data-lang="en">ENG</button>
+    </div>
+
     <div class="spaceship">
         <div class="spaceship-body">
             <img src="Assets/fd166e25-2914-4795-bcc7-d4b96f36eb45_removalai_preview.png" alt="Fusée" class="spaceship-img">
@@ -40,35 +45,29 @@
     <div class="container">
         <header class="glitch-container">
             <h1 class="glitch" data-text="ANAIS KADRI">ANAIS KADRI</h1>
-            <p class="subtitle">// DÉVELOPPEUR FULL-STACK_</p>
+            <p class="subtitle" data-en="// FULL-STACK DEVELOPER_">// DÉVELOPPEUR FULL-STACK_</p>
             <div class="header-line"></div>
         </header>
 
         <nav class="cyber-nav">
-            <button class="nav-btn active" data-section="accueil">
-                <span class="nav-icon"></span> ACCUEIL
+            <button class="nav-btn active" data-section="accueil"><span class="nav-icon"></span> <span data-en="HOME">ACCUEIL</span>
             </button>
-            <button class="nav-btn" data-section="formation">
-                <span class="nav-icon"></span> FORMATION
+            <button class="nav-btn" data-section="formation"><span class="nav-icon"></span> <span data-en="EDUCATION">FORMATION</span>
             </button>
-            <button class="nav-btn" data-section="portfolio">
-                <span class="nav-icon"></span> PORTFOLIO
+            <button class="nav-btn" data-section="portfolio"><span class="nav-icon"></span> <span data-en="PORTFOLIO">PORTFOLIO</span>
             </button>
-            <button class="nav-btn" data-section="skills">
-                <span class="nav-icon"></span> COMPÉTENCES
+            <button class="nav-btn" data-section="skills"><span class="nav-icon"></span> <span data-en="SKILLS">COMPÉTENCES</span>
             </button>
-            <button class="nav-btn" data-section="contact">
-                <span class="nav-icon"></span> CONTACT
+            <button class="nav-btn" data-section="contact"><span class="nav-icon"></span> <span data-en="CONTACT">CONTACT</span>
             </button>
-            <button class="nav-btn" data-section="hobbies">
-                <span class="nav-icon"></span> HOBBIES
+            <button class="nav-btn" data-section="hobbies"><span class="nav-icon"></span> <span data-en="HOBBIES">HOBBIES</span>
             </button>
         </nav>
 
         <main>
            <section id="accueil" class="section active">
     <div class="section-header">
-        <h2>&gt; ACCUEIL.EXE</h2>
+        <h2 data-en="&gt; HOME.EXE">&gt; ACCUEIL.EXE</h2>
         <div class="loading-bar"></div>
     </div>
 
@@ -86,17 +85,17 @@
 
             <div class="profile-info">
                 <p class="cyber-text">
-                    <span class="prompt">$</span> Développeuse web medior passionnée par les technologies émergentes, je m'investis actuellement comme bénévole à l'ULB dans une mission d'entraînement de véhicules autonomes par intelligence artificielle — simulation, perception et prise de décision en temps réel. En parallèle, je me forme activement en cybersécurité pour élargir mon spectre technique. Je suis à la recherche d'un poste en développement web où je pourrai allier créativité, rigueur et curiosité technologique.
+                    <span class="prompt">$</span><span data-en=" Medior web developer passionate about emerging technologies. I currently volunteer at ULB (IRIDIA) on training autonomous vehicles with AI — simulation, perception and real-time decision-making. In parallel I am actively training in cybersecurity to broaden my technical scope. I am looking for a web development position where I can combine creativity, rigour and technological curiosity."> Développeuse web medior passionnée par les technologies émergentes, je m'investis actuellement comme bénévole à l'ULB dans une mission d'entraînement de véhicules autonomes par intelligence artificielle — simulation, perception et prise de décision en temps réel. En parallèle, je me forme activement en cybersécurité pour élargir mon spectre technique. Je suis à la recherche d'un poste en développement web où je pourrai allier créativité, rigueur et curiosité technologique.</span>
                 </p>
                 <ul class="info-list">
-                    <li><span class="label">LOCALISATION:</span> Bruxelles, Belgique</li>
-                    <li><span class="label">STATUT:</span> <span class="status-online">● DISPONIBLE DÈS QUE POSSIBLE</span></li>
-                    <li><span class="label">EXPÉRIENCE:</span> Medior</li>
-                    <li><span class="label">RÉALISATION:</span> Suite de 5 logiciels pour un centre médical bruxellois (2026) <span class="status-online">● LIVRÉE</span></li>
-                    <li><span class="label">PROJET IA:</span> AIANA, assistante domestique vocale <span class="status-online">● EN COURS</span></li>
-                    <li><span class="label">BÉNÉVOLAT:</span> ULB — IRIDIA (Centre de Recherche en IA) — Entraînement IA / Véhicule Autonome</li>
-                    <li><span class="label">PROJET:</span> Robot bio-mimétique — extraction de venin de scorpion <span class="status-online">● EN COURS</span> // Startlab & hub.brussels</li>
-                    <li><span class="label">EN FORMATION:</span> Cybersécurité (Interface3)</li>
+                    <li><span class="label" data-en="LOCATION:">LOCALISATION:</span> <span data-en="Brussels, Belgium">Bruxelles, Belgique</span></li>
+                    <li><span class="label" data-en="STATUS:">STATUT:</span> <span class="status-online" data-en="● AVAILABLE AS SOON AS POSSIBLE">● DISPONIBLE DÈS QUE POSSIBLE</span></li>
+                    <li><span class="label" data-en="EXPERIENCE:">EXPÉRIENCE:</span> Medior</li>
+                    <li><span class="label" data-en="ACHIEVEMENT:">RÉALISATION:</span> <span data-en="Suite of 5 software tools for a Brussels medical centre (2026)">Suite de 5 logiciels pour un centre médical bruxellois (2026)</span> <span class="status-online" data-en="● DELIVERED">● LIVRÉE</span></li>
+                    <li><span class="label" data-en="AI PROJECT:">PROJET IA:</span> <span data-en="AIANA, voice home assistant">AIANA, assistante domestique vocale</span> <span class="status-online" data-en="● IN PROGRESS">● EN COURS</span></li>
+                    <li><span class="label" data-en="VOLUNTEERING:">BÉNÉVOLAT:</span> <span data-en="ULB — IRIDIA (AI Research Lab) — AI training / Autonomous vehicle">ULB — IRIDIA (Centre de Recherche en IA) — Entraînement IA / Véhicule Autonome</span></li>
+                    <li><span class="label" data-en="PROJECT:">PROJET:</span> <span data-en="Bio-mimetic robot — scorpion venom extraction">Robot bio-mimétique — extraction de venin de scorpion</span> <span class="status-online" data-en="● IN PROGRESS">● EN COURS</span> // Startlab & hub.brussels</li>
+                    <li><span class="label" data-en="TRAINING:">EN FORMATION:</span> <span data-en="Cybersecurity (Interface3)">Cybersécurité (Interface3)</span></li>
                 </ul>
             </div>
         </div>
@@ -105,15 +104,15 @@
     <!-- Bandeau : sites en ligne mis en avant -->
     <div class="featured-banner">
         <div class="featured-banner-head">
-            <span class="featured-label"><span class="status-online">●</span> MES SITES EN LIGNE</span>
-            <button class="featured-all" data-goto="portfolio">Voir tous mes projets →</button>
+            <span class="featured-label" data-en="&lt;span class=&quot;status-online&quot;&gt;●&lt;/span&gt; MY LIVE SITES"><span class="status-online">●</span> MES SITES EN LIGNE</span>
+            <button class="featured-all" data-goto="portfolio" data-en="See all my projects →">Voir tous mes projets →</button>
         </div>
         <div class="featured-track">
             <a class="featured-site" href="https://inxide.space" target="_blank" rel="noopener" style="--accent: #3b82f6;">
                 <span class="featured-thumb thumb-inxide"><img src="./Assets/inxide-logo.svg" alt=""></span>
                 <span class="featured-text">
                     <span class="featured-name">Inxide • Space</span>
-                    <span class="featured-desc">Réseau social politique, actu &amp; débats en direct</span>
+                    <span class="featured-desc" data-en="Political &amp; news social network, live debates">Réseau social politique, actu &amp; débats en direct</span>
                     <span class="featured-url">inxide.space ↗</span>
                 </span>
             </a>
@@ -121,7 +120,7 @@
                 <span class="featured-thumb"><img src="./Assets/9cb8d066-ffa5-42c4-8662-b79ecd80502f.jpeg" alt=""></span>
                 <span class="featured-text">
                     <span class="featured-name">Milo.</span>
-                    <span class="featured-desc">Présences par reconnaissance faciale</span>
+                    <span class="featured-desc" data-en="Attendance by facial recognition">Présences par reconnaissance faciale</span>
                     <span class="featured-url">wad11.interface3.be ↗</span>
                 </span>
             </a>
@@ -129,7 +128,7 @@
                 <span class="featured-thumb"><img src="./Assets/arachno-recolt.jpg" alt=""></span>
                 <span class="featured-text">
                     <span class="featured-name">Arachno-Recolt</span>
-                    <span class="featured-desc">Robot bio-mimétique d'extraction de venin</span>
+                    <span class="featured-desc" data-en="Bio-mimetic venom-extraction robot">Robot bio-mimétique d'extraction de venin</span>
                     <span class="featured-url">arachno-recolt.com ↗</span>
                 </span>
             </a>
@@ -137,7 +136,7 @@
                 <span class="featured-thumb thumb-butterz">B</span>
                 <span class="featured-text">
                     <span class="featured-name">Butterz Cosmetics</span>
-                    <span class="featured-desc">Ma marque de beurres corporels naturels</span>
+                    <span class="featured-desc" data-en="My natural body-butter brand">Ma marque de beurres corporels naturels</span>
                     <span class="featured-url">butterz-cosmetics.com ↗</span>
                 </span>
             </a>
@@ -147,56 +146,56 @@
     <!-- Bandeau : logiciels, avec galerie de captures et vidéos -->
     <div class="featured-banner software-banner">
         <div class="featured-banner-head">
-            <span class="featured-label"><span class="status-online">●</span> MES LOGICIELS — CAPTURES &amp; VIDÉOS</span>
-            <button class="featured-all" data-goto="portfolio">Voir les fiches →</button>
+            <span class="featured-label" data-en="&lt;span class=&quot;status-online&quot;&gt;●&lt;/span&gt; MY SOFTWARE — SCREENSHOTS &amp; VIDEOS"><span class="status-online">●</span> MES LOGICIELS — CAPTURES &amp; VIDÉOS</span>
+            <button class="featured-all" data-goto="portfolio" data-en="See the project cards →">Voir les fiches →</button>
         </div>
         <div class="software-track">
             <button type="button" class="featured-site" data-gallery="zoubida" style="--accent: #c4b5fd;">
                 <span class="featured-thumb thumb-shot"><img src="./Assets/portfolio/zoubida/zoubida-cover-mini.webp" alt=""></span>
                 <span class="featured-text">
                     <span class="featured-name">AIANA</span>
-                    <span class="featured-desc">IA domestique sur Raspberry Pi, pensée pour chaque foyer</span>
-                    <span class="featured-status">● EN COURS · galerie ▸</span>
+                    <span class="featured-desc" data-en="Home AI on Raspberry Pi, designed for every household">IA domestique sur Raspberry Pi, pensée pour chaque foyer</span>
+                    <span class="featured-status" data-en="● IN PROGRESS · gallery ▸">● EN COURS · galerie ▸</span>
                 </span>
             </button>
             <button type="button" class="featured-site" data-gallery="guitidispatcher" style="--accent: #38bdf8;">
                 <span class="featured-thumb thumb-shot"><img src="./Assets/portfolio/guitidispatcher/guitidispatcher-cover-mini.webp" alt=""></span>
                 <span class="featured-text">
-                    <span class="featured-name">GuitiDispatcher</span>
-                    <span class="featured-desc">Tri automatique des mails d&#x27;un secrétariat médical</span>
-                    <span class="featured-status">● LIVRÉ · galerie ▸</span>
+                    <span class="featured-name">Agent dispatcheur</span>
+                    <span class="featured-desc" data-en="Automatic triage of a medical front-desk inbox">Tri automatique des mails d&#x27;un secrétariat médical</span>
+                    <span class="featured-status" data-en="● DELIVERED · gallery ▸">● LIVRÉ · galerie ▸</span>
                 </span>
             </button>
             <button type="button" class="featured-site" data-gallery="guiticab" style="--accent: #14b8a6;">
                 <span class="featured-thumb thumb-shot"><img src="./Assets/portfolio/guiticab/guiticab-cover-mini.webp" alt=""></span>
                 <span class="featured-text">
-                    <span class="featured-name">GuitiCab</span>
-                    <span class="featured-desc">Planning des cabinets et rétrocessions</span>
-                    <span class="featured-status">● LIVRÉ · galerie ▸</span>
+                    <span class="featured-name">Organisateur cabinets</span>
+                    <span class="featured-desc" data-en="Consulting-room scheduling and fee sharing">Planning des cabinets et rétrocessions</span>
+                    <span class="featured-status" data-en="● DELIVERED · gallery ▸">● LIVRÉ · galerie ▸</span>
                 </span>
             </button>
             <button type="button" class="featured-site" data-gallery="guitigyn" style="--accent: #f472b6;">
                 <span class="featured-thumb thumb-shot"><img src="./Assets/portfolio/guitigyn/guitigyn-cover-mini.webp" alt=""></span>
                 <span class="featured-text">
-                    <span class="featured-name">GuitiGyn</span>
-                    <span class="featured-desc">Dossier gynécologique et suivi de grossesse</span>
-                    <span class="featured-status">● LIVRÉ · galerie ▸</span>
+                    <span class="featured-name">Programme gynéco</span>
+                    <span class="featured-desc" data-en="Gynaecology records and pregnancy tracking">Dossier gynécologique et suivi de grossesse</span>
+                    <span class="featured-status" data-en="● DELIVERED · gallery ▸">● LIVRÉ · galerie ▸</span>
                 </span>
             </button>
             <button type="button" class="featured-site" data-gallery="guitiplan" style="--accent: #818cf8;">
                 <span class="featured-thumb thumb-shot"><img src="./Assets/portfolio/guitiplan/guitiplan-cover-mini.webp" alt=""></span>
                 <span class="featured-text">
-                    <span class="featured-name">GuitiPlan</span>
-                    <span class="featured-desc">Horaires du personnel et portail des employées</span>
-                    <span class="featured-status">● LIVRÉ · galerie ▸</span>
+                    <span class="featured-name">Planning du personnel</span>
+                    <span class="featured-desc" data-en="Staff scheduling and employee portal">Horaires du personnel et portail des employées</span>
+                    <span class="featured-status" data-en="● DELIVERED · gallery ▸">● LIVRÉ · galerie ▸</span>
                 </span>
             </button>
             <button type="button" class="featured-site" data-gallery="guiti" style="--accent: #5eead4;">
                 <span class="featured-thumb thumb-shot"><img src="./Assets/portfolio/guiti/guiti-cover-mini.webp" alt=""></span>
                 <span class="featured-text">
-                    <span class="featured-name">Guiti · sécurité</span>
-                    <span class="featured-desc">Lanceur, sauvegarde chiffrée et sécurité du serveur</span>
-                    <span class="featured-status">● LIVRÉ · galerie ▸</span>
+                    <span class="featured-name">Sécurité &amp; sauvegarde</span>
+                    <span class="featured-desc" data-en="Launcher, encrypted backup and server security">Lanceur, sauvegarde chiffrée et sécurité du serveur</span>
+                    <span class="featured-status" data-en="● DELIVERED · gallery ▸">● LIVRÉ · galerie ▸</span>
                 </span>
             </button>
         </div>
@@ -206,7 +205,7 @@
 
             <section id="formation" class="section">
                 <div class="section-header">
-                    <h2>&gt; FORMATION.LOG</h2>
+                    <h2 data-en="&gt; EDUCATION.LOG">&gt; FORMATION.LOG</h2>
                     <a href="Assets/CV_Kadri_Anais_2025_2026.pdf" download="CV_Kadri_Anais_2025_2026.pdf" class="cv-download-icon" title="Télécharger mon CV">
                         <span class="download-icon-text">Télécharge mon CV </span>
                     </a>
@@ -251,15 +250,15 @@
 
             <section id="portfolio" class="section">
                 <div class="section-header">
-                    <h2>&gt; PORTFOLIO.DAT</h2>
+                    <h2 data-en="&gt; PORTFOLIO.DAT">&gt; PORTFOLIO.DAT</h2>
                     <div class="loading-bar"></div>
                 </div>
                 <div class="portfolio-filters" role="tablist" aria-label="Filtrer les projets">
-                    <button class="filter-btn active" data-filter="all">Tous <span class="filter-count">12</span></button>
-                    <button class="filter-btn" data-filter="pro">Logiciels métier <span class="filter-count">5</span></button>
-                    <button class="filter-btn" data-filter="ia">IA &amp; objets connectés <span class="filter-count">1</span></button>
-                    <button class="filter-btn" data-filter="app">Applications web <span class="filter-count">3</span></button>
-                    <button class="filter-btn" data-filter="site">Sites vitrines <span class="filter-count">3</span></button>
+                    <button class="filter-btn active" data-filter="all" data-en="All &lt;span class=&quot;filter-count&quot;&gt;12&lt;/span&gt;">Tous <span class="filter-count">12</span></button>
+                    <button class="filter-btn" data-filter="pro" data-en="Business software &lt;span class=&quot;filter-count&quot;&gt;5&lt;/span&gt;">Logiciels métier <span class="filter-count">5</span></button>
+                    <button class="filter-btn" data-filter="ia" data-en="AI &amp; connected devices &lt;span class=&quot;filter-count&quot;&gt;1&lt;/span&gt;">IA &amp; objets connectés <span class="filter-count">1</span></button>
+                    <button class="filter-btn" data-filter="app" data-en="Web apps &lt;span class=&quot;filter-count&quot;&gt;3&lt;/span&gt;">Applications web <span class="filter-count">3</span></button>
+                    <button class="filter-btn" data-filter="site" data-en="Showcase sites &lt;span class=&quot;filter-count&quot;&gt;3&lt;/span&gt;">Sites vitrines <span class="filter-count">3</span></button>
                 </div>
 
                 <div class="portfolio-grid">
@@ -269,15 +268,15 @@
                         <button type="button" class="project-image cover-shot" data-gallery="zoubida" aria-label="Ouvrir la galerie de AIANA">
                             <img src="./Assets/portfolio/zoubida/zoubida-cover.webp" alt="Capture d'écran de AIANA" loading="lazy">
                             <div class="project-overlay">
-                                <span class="project-type type-ia">IA DOMESTIQUE</span>
-                                <span class="project-status status-progress">● EN COURS</span>
+                                <span class="project-type type-ia" data-en="HOME AI">IA DOMESTIQUE</span>
+                                <span class="project-status status-progress" data-en="● IN PROGRESS">● EN COURS</span>
                             </div>
                             <span class="cover-play">▶ VOIR LA GALERIE</span>
                         </button>
                         <div class="project-content">
                             <div class="project-meta"><span>2026 →</span><span>Projet à long terme · Raspberry Pi 5 + écran Raspberry Pi</span></div>
                             <h3 class="project-title">AIANA</h3>
-                            <p class="project-tagline">Une IA domestique, adaptée à chaque foyer, avec un visage 3D en hologramme.</p>
+                            <p class="project-tagline" data-en="A home AI tailored to every household, with a 3D holographic face.">Une IA domestique, adaptée à chaque foyer, avec un visage 3D en hologramme.</p>
                             <button type="button" class="desc-toggle" aria-expanded="false"><span class="desc-toggle-label">Description</span><span class="desc-toggle-arrow">▾</span></button>
                             <div class="project-details" hidden>
                                 <p class="project-description">
@@ -304,26 +303,26 @@
                                 <span class="tech-tag">API STIB · iRail · Open-Meteo</span>
                             </div>
                             <div class="project-links">
-                                <button type="button" class="project-link primary gallery-btn" data-gallery="zoubida">GALERIE : CAPTURES &amp; VIDÉO ▸</button>
+                                <button type="button" class="project-link primary gallery-btn" data-gallery="zoubida" data-en="GALLERY: SCREENSHOTS &amp; VIDEO ▸">GALERIE : CAPTURES &amp; VIDÉO ▸</button>
                             </div>
                         </div>
                     </article>
 
                     <article class="project-card cyber-card featured" data-category="pro">
                         <div class="card-border"></div>
-                        <button type="button" class="project-image cover-shot" data-gallery="guitidispatcher" aria-label="Ouvrir la galerie de GuitiDispatcher">
-                            <img src="./Assets/portfolio/guitidispatcher/guitidispatcher-cover.webp" alt="Capture d'écran de GuitiDispatcher" loading="lazy">
+                        <button type="button" class="project-image cover-shot" data-gallery="guitidispatcher" aria-label="Ouvrir la galerie de l'agent dispatcheur">
+                            <img src="./Assets/portfolio/guitidispatcher/guitidispatcher-cover.webp" alt="Capture d'écran de l'agent dispatcheur" loading="lazy">
                             <div class="project-overlay">
-                                <span class="project-type type-pro">LOGICIEL MÉTIER</span>
-                                <span class="project-status status-live">● LIVRÉ</span>
+                                <span class="project-type type-pro" data-en="BUSINESS SOFTWARE">LOGICIEL MÉTIER</span>
+                                <span class="project-status status-live" data-en="● DELIVERED">● LIVRÉ</span>
                             </div>
                             <span class="cover-play">▶ VOIR LA GALERIE</span>
                         </button>
                         <div class="project-content">
-                            <div class="project-meta"><span>2026</span><span>Conception &amp; développement</span></div>
-                            <h3 class="project-title">GuitiDispatcher</h3>
-                            <p class="project-tagline">L&#x27;agent qui trie les mails d&#x27;un secrétariat médical.</p>
-                            <p class="project-client">Pour un centre médical pluridisciplinaire à Bruxelles</p>
+                            <div class="project-meta"><span>2026</span><span data-en="Design &amp; development">Conception &amp; développement</span></div>
+                            <h3 class="project-title">Agent dispatcheur</h3>
+                            <p class="project-tagline" data-en="The agent that triages a medical front-desk inbox.">L&#x27;agent qui trie les mails d&#x27;un secrétariat médical.</p>
+                            <p class="project-client" data-en="For a multidisciplinary medical centre in Brussels">Pour un centre médical pluridisciplinaire à Bruxelles</p>
                             <button type="button" class="desc-toggle" aria-expanded="false"><span class="desc-toggle-label">Description</span><span class="desc-toggle-arrow">▾</span></button>
                             <div class="project-details" hidden>
                                 <p class="project-description">
@@ -347,26 +346,26 @@
                                 <span class="tech-tag">unittest</span>
                             </div>
                             <div class="project-links">
-                                <button type="button" class="project-link primary gallery-btn" data-gallery="guitidispatcher">GALERIE : CAPTURES &amp; VIDÉO ▸</button>
+                                <button type="button" class="project-link primary gallery-btn" data-gallery="guitidispatcher" data-en="GALLERY: SCREENSHOTS &amp; VIDEO ▸">GALERIE : CAPTURES &amp; VIDÉO ▸</button>
                             </div>
                         </div>
                     </article>
 
                     <article class="project-card cyber-card" data-category="pro">
                         <div class="card-border"></div>
-                        <button type="button" class="project-image cover-shot" data-gallery="guiticab" aria-label="Ouvrir la galerie de GuitiCab">
-                            <img src="./Assets/portfolio/guiticab/guiticab-cover.webp" alt="Capture d'écran de GuitiCab" loading="lazy">
+                        <button type="button" class="project-image cover-shot" data-gallery="guiticab" aria-label="Ouvrir la galerie de l'organisateur cabinets">
+                            <img src="./Assets/portfolio/guiticab/guiticab-cover.webp" alt="Capture d'écran de l'organisateur cabinets" loading="lazy">
                             <div class="project-overlay">
-                                <span class="project-type type-pro">LOGICIEL MÉTIER</span>
-                                <span class="project-status status-live">● LIVRÉ</span>
+                                <span class="project-type type-pro" data-en="BUSINESS SOFTWARE">LOGICIEL MÉTIER</span>
+                                <span class="project-status status-live" data-en="● DELIVERED">● LIVRÉ</span>
                             </div>
                             <span class="cover-play">▶ VOIR LA GALERIE</span>
                         </button>
                         <div class="project-content">
-                            <div class="project-meta"><span>2026</span><span>Conception &amp; développement</span></div>
-                            <h3 class="project-title">GuitiCab</h3>
-                            <p class="project-tagline">34 praticiens, 13 cabinets : le planning et les rétrocessions.</p>
-                            <p class="project-client">Pour un centre médical pluridisciplinaire à Bruxelles</p>
+                            <div class="project-meta"><span>2026</span><span data-en="Design &amp; development">Conception &amp; développement</span></div>
+                            <h3 class="project-title">Organisateur cabinets</h3>
+                            <p class="project-tagline" data-en="34 practitioners, 13 rooms: scheduling and fee sharing.">34 praticiens, 13 cabinets : le planning et les rétrocessions.</p>
+                            <p class="project-client" data-en="For a multidisciplinary medical centre in Brussels">Pour un centre médical pluridisciplinaire à Bruxelles</p>
                             <button type="button" class="desc-toggle" aria-expanded="false"><span class="desc-toggle-label">Description</span><span class="desc-toggle-arrow">▾</span></button>
                             <div class="project-details" hidden>
                                 <p class="project-description">
@@ -390,26 +389,26 @@
                                 <span class="tech-tag">TOTP</span>
                             </div>
                             <div class="project-links">
-                                <button type="button" class="project-link primary gallery-btn" data-gallery="guiticab">GALERIE : CAPTURES &amp; VIDÉO ▸</button>
+                                <button type="button" class="project-link primary gallery-btn" data-gallery="guiticab" data-en="GALLERY: SCREENSHOTS &amp; VIDEO ▸">GALERIE : CAPTURES &amp; VIDÉO ▸</button>
                             </div>
                         </div>
                     </article>
 
                     <article class="project-card cyber-card" data-category="pro">
                         <div class="card-border"></div>
-                        <button type="button" class="project-image cover-shot" data-gallery="guitigyn" aria-label="Ouvrir la galerie de GuitiGyn">
-                            <img src="./Assets/portfolio/guitigyn/guitigyn-cover.webp" alt="Capture d'écran de GuitiGyn" loading="lazy">
+                        <button type="button" class="project-image cover-shot" data-gallery="guitigyn" aria-label="Ouvrir la galerie du programme gynéco">
+                            <img src="./Assets/portfolio/guitigyn/guitigyn-cover.webp" alt="Capture d'écran du programme gynéco" loading="lazy">
                             <div class="project-overlay">
-                                <span class="project-type type-pro">LOGICIEL MÉTIER</span>
-                                <span class="project-status status-live">● LIVRÉ</span>
+                                <span class="project-type type-pro" data-en="BUSINESS SOFTWARE">LOGICIEL MÉTIER</span>
+                                <span class="project-status status-live" data-en="● DELIVERED">● LIVRÉ</span>
                             </div>
                             <span class="cover-play">▶ VOIR LA GALERIE</span>
                         </button>
                         <div class="project-content">
-                            <div class="project-meta"><span>2026</span><span>Conception &amp; développement</span></div>
-                            <h3 class="project-title">GuitiGyn</h3>
-                            <p class="project-tagline">Le dossier gynécologique et le planning de grossesse.</p>
-                            <p class="project-client">Pour un centre médical pluridisciplinaire à Bruxelles</p>
+                            <div class="project-meta"><span>2026</span><span data-en="Design &amp; development">Conception &amp; développement</span></div>
+                            <h3 class="project-title">Programme gynéco</h3>
+                            <p class="project-tagline" data-en="Gynaecology records and pregnancy planning.">Le dossier gynécologique et le planning de grossesse.</p>
+                            <p class="project-client" data-en="For a multidisciplinary medical centre in Brussels">Pour un centre médical pluridisciplinaire à Bruxelles</p>
                             <button type="button" class="desc-toggle" aria-expanded="false"><span class="desc-toggle-label">Description</span><span class="desc-toggle-arrow">▾</span></button>
                             <div class="project-details" hidden>
                                 <p class="project-description">
@@ -434,26 +433,26 @@
                                 <span class="tech-tag">KMEHR · FHIR</span>
                             </div>
                             <div class="project-links">
-                                <button type="button" class="project-link primary gallery-btn" data-gallery="guitigyn">GALERIE : CAPTURES &amp; VIDÉO ▸</button>
+                                <button type="button" class="project-link primary gallery-btn" data-gallery="guitigyn" data-en="GALLERY: SCREENSHOTS &amp; VIDEO ▸">GALERIE : CAPTURES &amp; VIDÉO ▸</button>
                             </div>
                         </div>
                     </article>
 
                     <article class="project-card cyber-card" data-category="pro">
                         <div class="card-border"></div>
-                        <button type="button" class="project-image cover-shot" data-gallery="guitiplan" aria-label="Ouvrir la galerie de GuitiPlan">
-                            <img src="./Assets/portfolio/guitiplan/guitiplan-cover.webp" alt="Capture d'écran de GuitiPlan" loading="lazy">
+                        <button type="button" class="project-image cover-shot" data-gallery="guitiplan" aria-label="Ouvrir la galerie du planning du personnel">
+                            <img src="./Assets/portfolio/guitiplan/guitiplan-cover.webp" alt="Capture d'écran du planning du personnel" loading="lazy">
                             <div class="project-overlay">
-                                <span class="project-type type-pro">LOGICIEL MÉTIER</span>
-                                <span class="project-status status-live">● LIVRÉ</span>
+                                <span class="project-type type-pro" data-en="BUSINESS SOFTWARE">LOGICIEL MÉTIER</span>
+                                <span class="project-status status-live" data-en="● DELIVERED">● LIVRÉ</span>
                             </div>
                             <span class="cover-play">▶ VOIR LA GALERIE</span>
                         </button>
                         <div class="project-content">
-                            <div class="project-meta"><span>2026</span><span>Conception &amp; développement</span></div>
-                            <h3 class="project-title">GuitiPlan</h3>
-                            <p class="project-tagline">Les horaires du personnel, et son portail.</p>
-                            <p class="project-client">Pour un centre médical pluridisciplinaire à Bruxelles</p>
+                            <div class="project-meta"><span>2026</span><span data-en="Design &amp; development">Conception &amp; développement</span></div>
+                            <h3 class="project-title">Planning du personnel</h3>
+                            <p class="project-tagline" data-en="Staff scheduling and its portal.">Les horaires du personnel, et son portail.</p>
+                            <p class="project-client" data-en="For a multidisciplinary medical centre in Brussels">Pour un centre médical pluridisciplinaire à Bruxelles</p>
                             <button type="button" class="desc-toggle" aria-expanded="false"><span class="desc-toggle-label">Description</span><span class="desc-toggle-arrow">▾</span></button>
                             <div class="project-details" hidden>
                                 <p class="project-description">
@@ -477,26 +476,26 @@
                                 <span class="tech-tag">Microsoft Graph</span>
                             </div>
                             <div class="project-links">
-                                <button type="button" class="project-link primary gallery-btn" data-gallery="guitiplan">GALERIE : CAPTURES &amp; VIDÉO ▸</button>
+                                <button type="button" class="project-link primary gallery-btn" data-gallery="guitiplan" data-en="GALLERY: SCREENSHOTS &amp; VIDEO ▸">GALERIE : CAPTURES &amp; VIDÉO ▸</button>
                             </div>
                         </div>
                     </article>
 
                     <article class="project-card cyber-card" data-category="pro">
                         <div class="card-border"></div>
-                        <button type="button" class="project-image cover-shot" data-gallery="guiti" aria-label="Ouvrir la galerie de Guiti · sécurité">
-                            <img src="./Assets/portfolio/guiti/guiti-cover.webp" alt="Capture d'écran de Guiti · sécurité" loading="lazy">
+                        <button type="button" class="project-image cover-shot" data-gallery="guiti" aria-label="Ouvrir la galerie Sécurité & sauvegarde">
+                            <img src="./Assets/portfolio/guiti/guiti-cover.webp" alt="Capture d'écran Sécurité & sauvegarde" loading="lazy">
                             <div class="project-overlay">
-                                <span class="project-type type-pro">SÉCURITÉ</span>
-                                <span class="project-status status-live">● LIVRÉ</span>
+                                <span class="project-type type-pro" data-en="SECURITY">SÉCURITÉ</span>
+                                <span class="project-status status-live" data-en="● DELIVERED">● LIVRÉ</span>
                             </div>
                             <span class="cover-play">▶ VOIR LA GALERIE</span>
                         </button>
                         <div class="project-content">
                             <div class="project-meta"><span>2026</span><span>Audit &amp; déploiement</span></div>
-                            <h3 class="project-title">Guiti · sécurité</h3>
-                            <p class="project-tagline">Le lanceur des applications, la sauvegarde chiffrée et le serveur.</p>
-                            <p class="project-client">Pour un centre médical pluridisciplinaire à Bruxelles</p>
+                            <h3 class="project-title">Sécurité &amp; sauvegarde</h3>
+                            <p class="project-tagline" data-en="The app launcher, encrypted backup and server.">Le lanceur des applications, la sauvegarde chiffrée et le serveur.</p>
+                            <p class="project-client" data-en="For a multidisciplinary medical centre in Brussels">Pour un centre médical pluridisciplinaire à Bruxelles</p>
                             <button type="button" class="desc-toggle" aria-expanded="false"><span class="desc-toggle-label">Description</span><span class="desc-toggle-arrow">▾</span></button>
                             <div class="project-details" hidden>
                                 <p class="project-description">
@@ -517,7 +516,7 @@
                                 <span class="tech-tag">OWASP ASVS</span>
                             </div>
                             <div class="project-links">
-                                <button type="button" class="project-link primary gallery-btn" data-gallery="guiti">GALERIE : CAPTURES &amp; VIDÉO ▸</button>
+                                <button type="button" class="project-link primary gallery-btn" data-gallery="guiti" data-en="GALLERY: SCREENSHOTS &amp; VIDEO ▸">GALERIE : CAPTURES &amp; VIDÉO ▸</button>
                             </div>
                         </div>
                     </article>
@@ -527,14 +526,14 @@
                             <img src="./Assets/inxide-logo.svg" alt="Logo Inxide • Space" class="cover-logo">
                             <span class="cover-title">Inxide • Space</span>
                             <div class="project-overlay">
-                                <span class="project-type type-app">APPLICATION WEB</span>
-                                <span class="project-status status-live">● EN LIGNE</span>
+                                <span class="project-type type-app" data-en="WEB APP">APPLICATION WEB</span>
+                                <span class="project-status status-live" data-en="● LIVE">● EN LIGNE</span>
                             </div>
                         </a>
                         <div class="project-content">
                             <div class="project-meta"><span>2026</span><span>Full-stack · Conception &amp; déploiement</span></div>
                             <h3 class="project-title">Inxide • Space</h3>
-                            <p class="project-tagline">Le réseau social de la politique et de l'actualité.</p>
+                            <p class="project-tagline" data-en="The social network for politics and news.">Le réseau social de la politique et de l'actualité.</p>
                             <p class="project-description">
                                 Actualités mondiales pays par pays (71 éditions), pronostics politiques avec jetons virtuels, alertes citoyennes, débats vidéo en direct, chaînes TV du monde entier et réseau social complet : amis, messagerie, groupes et appels.
                             </p>
@@ -557,14 +556,14 @@
                         <a class="project-image" href="https://arachno-recolt.com" target="_blank" rel="noopener" aria-label="Ouvrir Arachno-Recolt">
                             <img src="./Assets/arachno-recolt.jpg" alt="Robot Arachno-Recolt">
                             <div class="project-overlay">
-                                <span class="project-type type-site">SITE VITRINE</span>
-                                <span class="project-status status-progress">● EN COURS</span>
+                                <span class="project-type type-site" data-en="SHOWCASE SITE">SITE VITRINE</span>
+                                <span class="project-status status-progress" data-en="● IN PROGRESS">● EN COURS</span>
                             </div>
                         </a>
                         <div class="project-content">
                             <div class="project-meta"><span>2026</span><span>Startlab &amp; hub.brussels</span></div>
                             <h3 class="project-title">Arachno-Recolt</h3>
-                            <p class="project-tagline">Robot bio-mimétique d'extraction de venin de scorpion.</p>
+                            <p class="project-tagline" data-en="Bio-mimetic scorpion-venom extraction robot.">Robot bio-mimétique d'extraction de venin de scorpion.</p>
                             <p class="project-description">
                                 Site du projet : dossier de conception (accès sur clé d'habilitation) et base de connaissances arachnologiques. Le robot remplace l'électrostimulation par une stimulation éthologique, pilotée par une IA prédictive, pour une extraction sans souffrance animale.
                             </p>
@@ -586,14 +585,14 @@
                         <a class="project-image cover-butterz" href="https://butterz-cosmetics.com" target="_blank" rel="noopener" aria-label="Ouvrir Butterz Cosmetics">
                             <span class="cover-title">Butterz<small>COSMETICS</small></span>
                             <div class="project-overlay">
-                                <span class="project-type type-site">SITE VITRINE</span>
-                                <span class="project-status status-progress">● BIENTÔT</span>
+                                <span class="project-type type-site" data-en="SHOWCASE SITE">SITE VITRINE</span>
+                                <span class="project-status status-progress" data-en="● SOON">● BIENTÔT</span>
                             </div>
                         </a>
                         <div class="project-content">
                             <div class="project-meta"><span>2026</span><span>Fondatrice</span></div>
                             <h3 class="project-title">Butterz Cosmetics</h3>
-                            <p class="project-tagline">Marque de beurres corporels naturels.</p>
+                            <p class="project-tagline" data-en="Natural body-butter brand.">Marque de beurres corporels naturels.</p>
                             <p class="project-description">
                                 Création de la marque : formulation de la gamme, recherche de fournisseurs, mise en conformité réglementaire européenne (CPNP, règlement UE 1223/2009) et site web de la marque, en cours de lancement.
                             </p>
@@ -614,14 +613,14 @@
                         <a class="project-image" href="http://wad11.interface3.be" target="_blank" rel="noopener" aria-label="Ouvrir la démo de Milo.">
                             <img src="./Assets/9cb8d066-ffa5-42c4-8662-b79ecd80502f.jpeg" alt="Milo.">
                             <div class="project-overlay">
-                                <span class="project-type type-app">APPLICATION WEB</span>
-                                <span class="project-status status-live">● ACTIF</span>
+                                <span class="project-type type-app" data-en="WEB APP">APPLICATION WEB</span>
+                                <span class="project-status status-live" data-en="● ACTIVE">● ACTIF</span>
                             </div>
                         </a>
                         <div class="project-content">
                             <div class="project-meta"><span>2025</span><span>Full-stack · Interface3</span></div>
                             <h3 class="project-title">Milo.</h3>
-                            <p class="project-tagline">Gestion des présences par reconnaissance faciale.</p>
+                            <p class="project-tagline" data-en="Attendance management by facial recognition.">Gestion des présences par reconnaissance faciale.</p>
                             <p class="project-description">
                                 J'ai conçu cette solution qui automatise la gestion des présences grâce à l'IA de Microsoft Azure. Du front-end JavaScript au backend PHP/MySQL, j'ai bâti une architecture complète pour offrir un outil de sécurité fiable et concret.
                             </p>
@@ -645,14 +644,14 @@
                         <a class="project-image" href="https://hackathon2025.interface3.be/" target="_blank" rel="noopener" aria-label="Ouvrir MyGouvernement.be">
                             <img src="./Assets/Capture d'écran 2025-12-09 195559.png" alt="Hackathon MyGouvernement.be">
                             <div class="project-overlay">
-                                <span class="project-type type-hack">HACKATHON</span>
-                                <span class="project-status status-live">● ACTIF</span>
+                                <span class="project-type type-hack" data-en="HACKATHON">HACKATHON</span>
+                                <span class="project-status status-live" data-en="● ACTIVE">● ACTIF</span>
                             </div>
                         </a>
                         <div class="project-content">
                             <div class="project-meta"><span>2025</span><span>Équipe Interface3 🚀</span></div>
                             <h3 class="project-title">MyGouvernement.be</h3>
-                            <p class="project-tagline">Simulateur des finances publiques belges.</p>
+                            <p class="project-tagline" data-en="Belgian public-finance simulator.">Simulateur des finances publiques belges.</p>
                             <p class="project-description">
                                 Développé lors d'un hackathon, ce simulateur place l'utilisateur aux commandes du budget du pays. L'interface JavaScript et le backend Flask rendent visible l'impact de chaque décision politique.
                             </p>
@@ -675,14 +674,14 @@
                         <a class="project-image" href="https://github.com/AnaK-pro/CV-Ana-s-Kadri/tree/main" target="_blank" rel="noopener" aria-label="Voir le code du CV en ligne">
                             <img src="./Assets/Capture d'écran 2025-12-09 195914.png" alt="CV en ligne">
                             <div class="project-overlay">
-                                <span class="project-type type-perso">PORTFOLIO</span>
-                                <span class="project-status status-done">● COMPLÉTÉ</span>
+                                <span class="project-type type-perso" data-en="PORTFOLIO">PORTFOLIO</span>
+                                <span class="project-status status-done" data-en="● COMPLETED">● COMPLÉTÉ</span>
                             </div>
                         </a>
                         <div class="project-content">
                             <div class="project-meta"><span>2025</span><span>Projet personnel</span></div>
                             <h3 class="project-title">CV en ligne</h3>
-                            <p class="project-tagline">Ce portfolio interactif, au style cyberpunk.</p>
+                            <p class="project-tagline" data-en="This interactive, cyberpunk-styled portfolio.">Ce portfolio interactif, au style cyberpunk.</p>
                             <p class="project-description">
                                 J'ai créé ce CV pour transformer ma présentation professionnelle en une expérience immersive : JavaScript vanilla, effets glitch et scanlines en CSS3, interface entièrement responsive.
                             </p>
@@ -701,7 +700,7 @@
 
             <section id="skills" class="section">
                 <div class="section-header">
-                    <h2>&gt; SKILLS.SYS</h2>
+                    <h2 data-en="&gt; SKILLS.SYS">&gt; SKILLS.SYS</h2>
                     <div class="loading-bar"></div>
                 </div>
                 <div class="skills-search">
@@ -1228,7 +1227,7 @@
 
             <section id="contact" class="section">
                 <div class="section-header">
-                    <h2>&gt; CONTACT.INI</h2>
+                    <h2 data-en="&gt; CONTACT.INI">&gt; CONTACT.INI</h2>
                     <div class="loading-bar"></div>
                 </div>
                 <div class="contact-grid">
@@ -1261,7 +1260,7 @@
 
             <section id="hobbies" class="section">
                 <div class="section-header">
-                    <h2>&gt; HOBBIES.RUN</h2>
+                    <h2 data-en="&gt; HOBBIES.RUN">&gt; HOBBIES.RUN</h2>
                     <div class="loading-bar"></div>
                 </div>
                 <div class="hobbies-content">
@@ -1365,5 +1364,6 @@
     <script src="script.js"></script>
     <script src="galerie-donnees.js"></script>
     <script src="galerie.js"></script>
+    <script src="traduction.js"></script>
 </body>
 </html>

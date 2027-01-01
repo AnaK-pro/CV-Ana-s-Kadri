@@ -30,7 +30,7 @@ const GALERIES = {
         ],
     },
     guitidispatcher: {
-        titre: 'GuitiDispatcher — l\'agent du secrétariat',
+        titre: 'Agent dispatcheur — tri des mails du secrétariat',
         sousTitre: 'Logiciel métier livré · centre médical bruxellois · données fictives',
         points: [
             'Trie chaque mail et le transfère au bon praticien, avec les pièces jointes',
@@ -64,7 +64,7 @@ const GALERIES = {
         ],
     },
     guiticab: {
-        titre: 'GuitiCab — cabinets et rétrocessions',
+        titre: 'Organisateur cabinets — planning et rétrocessions',
         sousTitre: 'Logiciel métier livré · 34 praticiens, 13 cabinets · données fictives',
         points: [
             'Répartition automatique : cabinet fixe, spécialité, matériel, préférences, habitudes',
@@ -84,13 +84,13 @@ const GALERIES = {
             img('guiticab', 'cab-03-cabinets-libres', 'Trouver un cabinet libre',
                 'Toutes les cases libres de la semaine, avec une recherche par praticien, jour et moment. Un clic sur « libre » y place quelqu\'un.'),
             img('guiticab', 'cab-04-praticiens', 'Les praticiens',
-                'Spécialité, cabinet attitré, créneaux habituels et contact. Chaque fiche se saisit par horaires (« mardi 9 h – 16 h 30 ») : GuitiCab en déduit les demi-journées.'),
+                'Spécialité, cabinet attitré, créneaux habituels et contact. Chaque fiche se saisit par horaires (« mardi 9 h – 16 h 30 ») : le logiciel en déduit les demi-journées.'),
             img('guiticab', 'cab-05-cabinets', 'Les cabinets',
                 'Spécialités et matériel de chaque cabinet (fauteuil dentaire, matériel de prélèvement…), cabinets fixes et taux d\'occupation de la semaine.'),
         ],
     },
     guitigyn: {
-        titre: 'GuitiGyn — suivi gynécologique',
+        titre: 'Programme gynéco — suivi de grossesse',
         sousTitre: 'Logiciel métier livré · gynécologues, sages-femmes, secrétariat · patientes fictives',
         points: [
             'Terme et dix rendez-vous de grossesse calculés depuis la date des dernières règles',
@@ -120,7 +120,7 @@ const GALERIES = {
         ],
     },
     guitiplan: {
-        titre: 'GuitiPlan — horaires du personnel',
+        titre: 'Planning du personnel — horaires et portail',
         sousTitre: 'Logiciel métier livré · secrétaires et assistantes dentaires · équipe fictive',
         points: [
             'Planning du mois généré selon les contrats, les congés et les dentistes présents',
@@ -142,7 +142,7 @@ const GALERIES = {
             img('guitiplan', 'plan-05-compteurs', 'Les compteurs d\'heures',
                 'Objectif, planifié, presté, absences payées, récupérations, heures converties en congé et compteur cumulé, pour chaque personne.'),
             img('guitiplan', 'plan-06-dentistes', 'La présence des dentistes',
-                'Reprise de GuitiCab, horaires habituels et rendez-vous Outlook : sans dentiste présent, aucune assistante n\'est prévue au fauteuil.'),
+                'Reprise de l\'organisateur de cabinets, horaires habituels et rendez-vous Outlook : sans dentiste présent, aucune assistante n\'est prévue au fauteuil.'),
             img('guitiplan', 'plan-07-portail', 'Le portail d\'une assistante',
                 'Ses prochains jours de travail, sa prochaine prestation, son compteur d\'heures et ses demandes en cours, sur ordinateur ou téléphone.'),
             img('guitiplan', 'plan-08-mon-planning', 'Son planning du mois',
@@ -154,7 +154,7 @@ const GALERIES = {
         ],
     },
     guiti: {
-        titre: 'Guiti — lanceur et sécurité',
+        titre: 'Sécurité & sauvegarde — lanceur et serveur',
         sousTitre: 'Livré · audit de sécurité, sauvegarde chiffrée, installation du serveur',
         points: [
             'Une page qui démarre et surveille les applications et leur synchronisation Outlook',
