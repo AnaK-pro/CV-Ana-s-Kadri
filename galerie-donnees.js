@@ -5,7 +5,7 @@ const video = (projet, prefixe, titre, texte) => ({ type: 'video', src: `${P}/${
 
 const GALERIES = {
     zoubida: {
-        titre: 'Zoubida — assistante domestique IA',
+        titre: 'AIANA — assistante domestique IA',
         sousTitre: 'Projet à long terme, en cours · Raspberry Pi 5 + écran officiel Raspberry Pi · vers une IA domestique commercialisable',
         points: [
             'Répond à la voix : météo, STIB, trains, infos, minuteurs, rappels',
@@ -20,9 +20,9 @@ const GALERIES = {
             'API STIB temps réel', 'iRail', 'Open-Meteo', 'Flux RSS', 'OpenStreetMap'],
         medias: [
             video('zoubida', 'zoubida', 'Son écran, en mouvement',
-                'L\'écran permanent de Zoubida, affiché sur l\'écran Raspberry Pi posé dans la maison : heure, météo, prochains passages STIB et trains, titres de l\'actualité, et au centre son visage 3D en hologramme qui respire, cligne des yeux et s\'anime quand elle parle.'),
+                'L\'écran permanent d\'AIANA, affiché sur l\'écran Raspberry Pi posé dans la maison : heure, météo, prochains passages STIB et trains, titres de l\'actualité, et au centre son visage 3D en hologramme qui respire, cligne des yeux et s\'anime quand elle parle.'),
             img('zoubida', 'zoubida-01-ecran', 'L\'écran d\'accueil',
-                'Tout se lit de loin : l\'heure, la météo du jour et des prochains jours, les transports en temps réel et les infos. On lui parle (« Zoubida, le prochain métro ? »), on touche son visage ou on écrit dans le champ du bas.'),
+                'Tout se lit de loin : l\'heure, la météo du jour et des prochains jours, les transports en temps réel et les infos. On lui parle (« AIANA, le prochain métro ? »), on touche son visage ou on écrit dans le champ du bas.'),
             img('zoubida', 'zoubida-02-reglages', 'Ses réglages',
                 'Wi-Fi, clé du « cerveau en ligne » (gratuite ; sans clé, elle fonctionne entièrement en local) et adresse de la maison, d\'où elle déduit les arrêts et la gare les plus proches. Tout reste sur l\'appareil.'),
             img('zoubida', 'zoubida-03-reglages-suite', 'Sa personnalité',
