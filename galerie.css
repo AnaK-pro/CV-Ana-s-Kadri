@@ -1,10 +1,18 @@
 /* ===== Galeries du portfolio (captures et vidéos d'écran, avec explications) ===== */
 
-/* Chaque fiche garde sa propre hauteur : ouvrir la description d'une fiche ne doit
-   pas allonger les autres. (Par défaut, une grille étire toutes les cases d'une même
-   ligne à la hauteur de la plus grande.) */
+/* Disposition « mur » (masonry) en colonnes CSS : les fiches se replacent toutes seules
+   quand on déroule une description, donc pas de zone vide. Pas de JS, fiable avec les onglets. */
 .portfolio-grid {
-    align-items: start;
+    display: block;
+    column-width: 350px;
+    column-gap: 2rem;
+}
+
+.portfolio-grid .project-card {
+    width: 100%;
+    margin: 0 0 2rem;
+    break-inside: avoid;
+    -webkit-column-break-inside: avoid;
 }
 
 /* Survol des fiches : effet adouci (sinon le texte devenait illisible).
