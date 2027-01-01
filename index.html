@@ -6,6 +6,7 @@
     <title>Anaïs Kadri</title>
     <link rel="icon" type="image/jpg" href="./Assets/c12b9fc7-6ecf-4027-a53f-034b15cf4d56_removalai_preview.png">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="galerie.css">
 </head>
 <body>
     <div class="scanline"></div>
@@ -113,6 +114,64 @@
         </div>
     </div>
 
+    <!-- Bandeau : logiciels, avec galerie de captures et vidéos -->
+    <div class="featured-banner software-banner">
+        <div class="featured-banner-head">
+            <span class="featured-label"><span class="status-online">●</span> MES LOGICIELS — CAPTURES &amp; VIDÉOS</span>
+            <button class="featured-all" data-goto="portfolio">Voir les fiches →</button>
+        </div>
+        <div class="software-track">
+            <button type="button" class="featured-site" data-gallery="zoubida" style="--accent: #c4b5fd;">
+                <span class="featured-thumb thumb-shot"><img src="./Assets/portfolio/zoubida/zoubida-cover-mini.webp" alt=""></span>
+                <span class="featured-text">
+                    <span class="featured-name">Zoubida</span>
+                    <span class="featured-desc">IA domestique sur Raspberry Pi, pensée pour chaque foyer</span>
+                    <span class="featured-status">● EN COURS · galerie ▸</span>
+                </span>
+            </button>
+            <button type="button" class="featured-site" data-gallery="guitidispatcher" style="--accent: #38bdf8;">
+                <span class="featured-thumb thumb-shot"><img src="./Assets/portfolio/guitidispatcher/guitidispatcher-cover-mini.webp" alt=""></span>
+                <span class="featured-text">
+                    <span class="featured-name">GuitiDispatcher</span>
+                    <span class="featured-desc">Tri automatique des mails d&#x27;un secrétariat médical</span>
+                    <span class="featured-status">● LIVRÉ · galerie ▸</span>
+                </span>
+            </button>
+            <button type="button" class="featured-site" data-gallery="guiticab" style="--accent: #14b8a6;">
+                <span class="featured-thumb thumb-shot"><img src="./Assets/portfolio/guiticab/guiticab-cover-mini.webp" alt=""></span>
+                <span class="featured-text">
+                    <span class="featured-name">GuitiCab</span>
+                    <span class="featured-desc">Planning des cabinets et rétrocessions</span>
+                    <span class="featured-status">● LIVRÉ · galerie ▸</span>
+                </span>
+            </button>
+            <button type="button" class="featured-site" data-gallery="guitigyn" style="--accent: #f472b6;">
+                <span class="featured-thumb thumb-shot"><img src="./Assets/portfolio/guitigyn/guitigyn-cover-mini.webp" alt=""></span>
+                <span class="featured-text">
+                    <span class="featured-name">GuitiGyn</span>
+                    <span class="featured-desc">Dossier gynécologique et suivi de grossesse</span>
+                    <span class="featured-status">● LIVRÉ · galerie ▸</span>
+                </span>
+            </button>
+            <button type="button" class="featured-site" data-gallery="guitiplan" style="--accent: #818cf8;">
+                <span class="featured-thumb thumb-shot"><img src="./Assets/portfolio/guitiplan/guitiplan-cover-mini.webp" alt=""></span>
+                <span class="featured-text">
+                    <span class="featured-name">GuitiPlan</span>
+                    <span class="featured-desc">Horaires du personnel et portail des employées</span>
+                    <span class="featured-status">● LIVRÉ · galerie ▸</span>
+                </span>
+            </button>
+            <button type="button" class="featured-site" data-gallery="guiti" style="--accent: #5eead4;">
+                <span class="featured-thumb thumb-shot"><img src="./Assets/portfolio/guiti/guiti-cover-mini.webp" alt=""></span>
+                <span class="featured-text">
+                    <span class="featured-name">Guiti · sécurité</span>
+                    <span class="featured-desc">Lanceur, sauvegarde chiffrée et sécurité du serveur</span>
+                    <span class="featured-status">● LIVRÉ · galerie ▸</span>
+                </span>
+            </button>
+        </div>
+    </div>
+
     <div class="cyber-card">
         <div class="card-border"></div>
         <div class="profile-content">
@@ -133,6 +192,8 @@
                     <li><span class="label">LOCALISATION:</span> Bruxelles, Belgique</li>
                     <li><span class="label">STATUT:</span> <span class="status-online">● DISPONIBLE DÈS QUE POSSIBLE</span></li>
                     <li><span class="label">EXPÉRIENCE:</span> Junior</li>
+                    <li><span class="label">RÉALISATION:</span> Suite de 5 logiciels pour un centre médical bruxellois (2026) <span class="status-online">● LIVRÉE</span></li>
+                    <li><span class="label">PROJET IA:</span> Zoubida, assistante domestique vocale <span class="status-online">● EN COURS</span></li>
                     <li><span class="label">BÉNÉVOLAT:</span> ULB — IRIDIA (Centre de Recherche en IA) — Entraînement IA / Véhicule Autonome</li>
                     <li><span class="label">PROJET:</span> Robot bio-mimétique — extraction de venin de scorpion <span class="status-online">● EN COURS</span> // Startlab & hub.brussels</li>
                     <li><span class="label">EN FORMATION:</span> Cybersécurité (Interface3)</li>
@@ -193,12 +254,254 @@
                     <div class="loading-bar"></div>
                 </div>
                 <div class="portfolio-filters" role="tablist" aria-label="Filtrer les projets">
-                    <button class="filter-btn active" data-filter="all">Tous <span class="filter-count">6</span></button>
+                    <button class="filter-btn active" data-filter="all">Tous <span class="filter-count">12</span></button>
+                    <button class="filter-btn" data-filter="pro">Logiciels métier <span class="filter-count">5</span></button>
+                    <button class="filter-btn" data-filter="ia">IA &amp; objets connectés <span class="filter-count">1</span></button>
                     <button class="filter-btn" data-filter="app">Applications web <span class="filter-count">3</span></button>
                     <button class="filter-btn" data-filter="site">Sites vitrines <span class="filter-count">3</span></button>
                 </div>
 
                 <div class="portfolio-grid">
+
+                    <article class="project-card cyber-card featured" data-category="ia">
+                        <div class="card-border"></div>
+                        <button type="button" class="project-image cover-shot" data-gallery="zoubida" aria-label="Ouvrir la galerie de Zoubida">
+                            <img src="./Assets/portfolio/zoubida/zoubida-cover.webp" alt="Capture d'écran de Zoubida" loading="lazy">
+                            <div class="project-overlay">
+                                <span class="project-type type-ia">IA DOMESTIQUE</span>
+                                <span class="project-status status-progress">● EN COURS</span>
+                            </div>
+                            <span class="cover-play">▶ VOIR LA GALERIE</span>
+                        </button>
+                        <div class="project-content">
+                            <div class="project-meta"><span>2026 →</span><span>Projet à long terme · Raspberry Pi 5 + écran Raspberry Pi</span></div>
+                            <h3 class="project-title">Zoubida</h3>
+                            <p class="project-tagline">Une IA domestique, adaptée à chaque foyer, avec un visage 3D en hologramme.</p>
+                            <p class="project-description">
+                                Elle tourne sur un Raspberry Pi 5 relié à l&#x27;écran officiel Raspberry Pi, posé dans la maison. Elle affiche l&#x27;heure, la météo, les passages STIB, les trains et l&#x27;actualité, et répond à la voix : transports, minuteurs, rappels de médicaments, devoirs guidés pas à pas. Elle reconnaît les visages en local, se souvient des personnes de la maison et passe toute seule sur des modèles locaux si Internet coupe. Objectif à long terme : en faire un produit commercialisable, qui s&#x27;adapte à chaque foyer.
+                            </p>
+                            <ul class="project-highlights">
+                                <li>Conversation continue, sans redire son nom</li>
+                                <li>Arrêts bruxellois compris en français et en néerlandais, même mal prononcés</li>
+                                <li>Coût de fonctionnement : 0 € (modèles open source)</li>
+                            </ul>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">FastAPI</span>
+                                <span class="tech-tag">WebSocket</span>
+                                <span class="tech-tag">Three.js</span>
+                                <span class="tech-tag">Whisper</span>
+                                <span class="tech-tag">GPT-OSS (Groq)</span>
+                                <span class="tech-tag">Piper TTS</span>
+                                <span class="tech-tag">OpenCV</span>
+                                <span class="tech-tag">Ollama</span>
+                                <span class="tech-tag">Raspberry Pi 5</span>
+                                <span class="tech-tag">systemd</span>
+                                <span class="tech-tag">API STIB · iRail · Open-Meteo</span>
+                            </div>
+                            <div class="project-links">
+                                <button type="button" class="project-link primary gallery-btn" data-gallery="zoubida">GALERIE : CAPTURES &amp; VIDÉO ▸</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card cyber-card featured" data-category="pro">
+                        <div class="card-border"></div>
+                        <button type="button" class="project-image cover-shot" data-gallery="guitidispatcher" aria-label="Ouvrir la galerie de GuitiDispatcher">
+                            <img src="./Assets/portfolio/guitidispatcher/guitidispatcher-cover.webp" alt="Capture d'écran de GuitiDispatcher" loading="lazy">
+                            <div class="project-overlay">
+                                <span class="project-type type-pro">LOGICIEL MÉTIER</span>
+                                <span class="project-status status-live">● LIVRÉ</span>
+                            </div>
+                            <span class="cover-play">▶ VOIR LA GALERIE</span>
+                        </button>
+                        <div class="project-content">
+                            <div class="project-meta"><span>2026</span><span>Conception &amp; développement</span></div>
+                            <h3 class="project-title">GuitiDispatcher</h3>
+                            <p class="project-tagline">L&#x27;agent qui trie les mails d&#x27;un secrétariat médical.</p>
+                            <p class="project-client">Pour un centre médical pluridisciplinaire à Bruxelles</p>
+                            <p class="project-description">
+                                Il surveille la boîte Microsoft 365 du secrétariat, transfère chaque mail au bon praticien, prévient le patient, propose et inscrit des rendez-vous dans les agendas Outlook, et relaie mot pour mot les réponses des praticiens. Des règles explicables, sans IA : en cas de doute, rien n&#x27;est envoyé et le secrétariat reprend la main.
+                            </p>
+                            <ul class="project-highlights">
+                                <li>Rendez-vous par mail en français, néerlandais et anglais</li>
+                                <li>Jamais de double envoi, même après une coupure</li>
+                                <li>212 tests automatiques sur une boîte Microsoft 365 simulée</li>
+                            </ul>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Flask</span>
+                                <span class="tech-tag">Waitress</span>
+                                <span class="tech-tag">Microsoft Graph</span>
+                                <span class="tech-tag">MSAL · OAuth 2.0</span>
+                                <span class="tech-tag">SQLite</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">HTML / CSS</span>
+                                <span class="tech-tag">unittest</span>
+                            </div>
+                            <div class="project-links">
+                                <button type="button" class="project-link primary gallery-btn" data-gallery="guitidispatcher">GALERIE : CAPTURES &amp; VIDÉO ▸</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card cyber-card" data-category="pro">
+                        <div class="card-border"></div>
+                        <button type="button" class="project-image cover-shot" data-gallery="guiticab" aria-label="Ouvrir la galerie de GuitiCab">
+                            <img src="./Assets/portfolio/guiticab/guiticab-cover.webp" alt="Capture d'écran de GuitiCab" loading="lazy">
+                            <div class="project-overlay">
+                                <span class="project-type type-pro">LOGICIEL MÉTIER</span>
+                                <span class="project-status status-live">● LIVRÉ</span>
+                            </div>
+                            <span class="cover-play">▶ VOIR LA GALERIE</span>
+                        </button>
+                        <div class="project-content">
+                            <div class="project-meta"><span>2026</span><span>Conception &amp; développement</span></div>
+                            <h3 class="project-title">GuitiCab</h3>
+                            <p class="project-tagline">34 praticiens, 13 cabinets : le planning et les rétrocessions.</p>
+                            <p class="project-client">Pour un centre médical pluridisciplinaire à Bruxelles</p>
+                            <p class="project-description">
+                                Planning par cabinet, répartition automatique selon la spécialité, le matériel et les habitudes, demandes des praticiens et remplacements de dernière minute, espace personnel par lien, factures PDF de rétrocession et synchronisation avec les agendas Outlook dans les deux sens.
+                            </p>
+                            <ul class="project-highlights">
+                                <li>Répartition intelligente, avec aperçu avant d&#x27;appliquer</li>
+                                <li>Outlook ⇄ planning synchronisés en moins d&#x27;une minute</li>
+                                <li>Double authentification, rôles et journal des modifications</li>
+                            </ul>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">SQLite</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">HTML / CSS</span>
+                                <span class="tech-tag">Microsoft Graph</span>
+                                <span class="tech-tag">Microsoft Entra ID</span>
+                                <span class="tech-tag">PDF (moteur maison)</span>
+                                <span class="tech-tag">SMTP</span>
+                                <span class="tech-tag">TOTP</span>
+                            </div>
+                            <div class="project-links">
+                                <button type="button" class="project-link primary gallery-btn" data-gallery="guiticab">GALERIE : CAPTURES &amp; VIDÉO ▸</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card cyber-card" data-category="pro">
+                        <div class="card-border"></div>
+                        <button type="button" class="project-image cover-shot" data-gallery="guitigyn" aria-label="Ouvrir la galerie de GuitiGyn">
+                            <img src="./Assets/portfolio/guitigyn/guitigyn-cover.webp" alt="Capture d'écran de GuitiGyn" loading="lazy">
+                            <div class="project-overlay">
+                                <span class="project-type type-pro">LOGICIEL MÉTIER</span>
+                                <span class="project-status status-live">● LIVRÉ</span>
+                            </div>
+                            <span class="cover-play">▶ VOIR LA GALERIE</span>
+                        </button>
+                        <div class="project-content">
+                            <div class="project-meta"><span>2026</span><span>Conception &amp; développement</span></div>
+                            <h3 class="project-title">GuitiGyn</h3>
+                            <p class="project-tagline">Le dossier gynécologique et le planning de grossesse.</p>
+                            <p class="project-client">Pour un centre médical pluridisciplinaire à Bruxelles</p>
+                            <p class="project-description">
+                                À partir de la date des dernières règles, l&#x27;application calcule le terme et propose les dix rendez-vous du suivi, aux bonnes semaines et aux heures libres du praticien. Résultats de laboratoire lus automatiquement, alertes (vaccins, rhésus…), rapports de consultation, facturation INAMI et feuille patiente en quatre langues.
+                            </p>
+                            <ul class="project-highlights">
+                                <li>Résultats HealthOne, Medidoc, KMEHR et FHIR lus automatiquement</li>
+                                <li>Lecture de la carte d&#x27;identité belge (eID)</li>
+                                <li>Le secrétariat ne voit jamais le contenu médical</li>
+                            </ul>
+                            <div class="project-tech">
+                                <span class="tech-tag">TypeScript</span>
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Vite</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">Fastify</span>
+                                <span class="tech-tag">SQLite</span>
+                                <span class="tech-tag">Vitest</span>
+                                <span class="tech-tag">Microsoft Graph</span>
+                                <span class="tech-tag">eID</span>
+                                <span class="tech-tag">KMEHR · FHIR</span>
+                            </div>
+                            <div class="project-links">
+                                <button type="button" class="project-link primary gallery-btn" data-gallery="guitigyn">GALERIE : CAPTURES &amp; VIDÉO ▸</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card cyber-card" data-category="pro">
+                        <div class="card-border"></div>
+                        <button type="button" class="project-image cover-shot" data-gallery="guitiplan" aria-label="Ouvrir la galerie de GuitiPlan">
+                            <img src="./Assets/portfolio/guitiplan/guitiplan-cover.webp" alt="Capture d'écran de GuitiPlan" loading="lazy">
+                            <div class="project-overlay">
+                                <span class="project-type type-pro">LOGICIEL MÉTIER</span>
+                                <span class="project-status status-live">● LIVRÉ</span>
+                            </div>
+                            <span class="cover-play">▶ VOIR LA GALERIE</span>
+                        </button>
+                        <div class="project-content">
+                            <div class="project-meta"><span>2026</span><span>Conception &amp; développement</span></div>
+                            <h3 class="project-title">GuitiPlan</h3>
+                            <p class="project-tagline">Les horaires du personnel, et son portail.</p>
+                            <p class="project-client">Pour un centre médical pluridisciplinaire à Bruxelles</p>
+                            <p class="project-description">
+                                Le planning du mois se génère à partir des contrats, des disponibilités, des congés et des dentistes présents, avec les heures de contrat exactement respectées et les pauses décalées. Chaque secrétaire et assistante a son portail : planning, heures à confirmer, congés avec certificat, échanges entre collègues.
+                            </p>
+                            <ul class="project-highlights">
+                                <li>Génération du mois avec aperçu et explication des trous</li>
+                                <li>Échanges de prestations vérifiés des deux côtés</li>
+                                <li>Lien d&#x27;agenda pour téléphone et Outlook</li>
+                            </ul>
+                            <div class="project-tech">
+                                <span class="tech-tag">TypeScript</span>
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Vite</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">Fastify</span>
+                                <span class="tech-tag">SQLite</span>
+                                <span class="tech-tag">Vitest</span>
+                                <span class="tech-tag">iCalendar</span>
+                                <span class="tech-tag">Microsoft Graph</span>
+                            </div>
+                            <div class="project-links">
+                                <button type="button" class="project-link primary gallery-btn" data-gallery="guitiplan">GALERIE : CAPTURES &amp; VIDÉO ▸</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card cyber-card" data-category="pro">
+                        <div class="card-border"></div>
+                        <button type="button" class="project-image cover-shot" data-gallery="guiti" aria-label="Ouvrir la galerie de Guiti · sécurité">
+                            <img src="./Assets/portfolio/guiti/guiti-cover.webp" alt="Capture d'écran de Guiti · sécurité" loading="lazy">
+                            <div class="project-overlay">
+                                <span class="project-type type-pro">SÉCURITÉ</span>
+                                <span class="project-status status-live">● LIVRÉ</span>
+                            </div>
+                            <span class="cover-play">▶ VOIR LA GALERIE</span>
+                        </button>
+                        <div class="project-content">
+                            <div class="project-meta"><span>2026</span><span>Audit &amp; déploiement</span></div>
+                            <h3 class="project-title">Guiti · sécurité</h3>
+                            <p class="project-tagline">Le lanceur des applications, la sauvegarde chiffrée et le serveur.</p>
+                            <p class="project-client">Pour un centre médical pluridisciplinaire à Bruxelles</p>
+                            <p class="project-description">
+                                Une page d&#x27;accueil qui démarre et surveille les applications, un audit de sécurité suivi des corrections dans le code, une sauvegarde chiffrée que le serveur lui-même ne peut pas relire, un contrôle d&#x27;intégrité des programmes et des scripts qui préparent le serveur (pare-feu, droits, tâches planifiées).
+                            </p>
+                            <ul class="project-highlights">
+                                <li>Sauvegarde chiffrée X25519 + AES-256-GCM</li>
+                                <li>Double authentification TOTP dans toutes les applications</li>
+                                <li>Contrôle d&#x27;intégrité SHA-256 des programmes</li>
+                            </ul>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Node.js (crypto)</span>
+                                <span class="tech-tag">PowerShell</span>
+                                <span class="tech-tag">Windows Server</span>
+                                <span class="tech-tag">TOTP · RFC 6238</span>
+                                <span class="tech-tag">OWASP ASVS</span>
+                            </div>
+                            <div class="project-links">
+                                <button type="button" class="project-link primary gallery-btn" data-gallery="guiti">GALERIE : CAPTURES &amp; VIDÉO ▸</button>
+                            </div>
+                        </div>
+                    </article>
                     <article class="project-card cyber-card featured" data-category="app">
                         <div class="card-border"></div>
                         <a class="project-image cover-inxide" href="https://inxide.space" target="_blank" rel="noopener" aria-label="Ouvrir Inxide • Space">
@@ -1011,7 +1314,37 @@
         </div>
     </div>
 
+    <div id="gallery-modal" class="gallery-modal" role="dialog" aria-modal="true" aria-labelledby="gallery-title" aria-hidden="true">
+        <div class="gallery-head">
+            <div>
+                <div id="gallery-title" class="gallery-title"></div>
+                <div id="gallery-sub" class="gallery-sub"></div>
+            </div>
+            <button id="gallery-close" class="gallery-close" aria-label="Fermer la galerie">&times;</button>
+        </div>
+        <div class="gallery-body">
+            <div id="gallery-stage" class="gallery-stage">
+                <span id="gallery-badge" class="gallery-badge" hidden>▶ Vidéo de l'écran</span>
+                <button class="gallery-nav prev" aria-label="Image précédente">‹</button>
+                <img id="gallery-img" alt="">
+                <button class="gallery-nav next" aria-label="Image suivante">›</button>
+            </div>
+            <aside class="gallery-side">
+                <div id="gallery-counter" class="gallery-counter"></div>
+                <h3 id="gallery-caption-title" class="gallery-caption-title"></h3>
+                <p id="gallery-caption-text" class="gallery-caption-text"></p>
+                <h4>POINTS FORTS</h4>
+                <ul id="gallery-points" class="project-highlights"></ul>
+                <h4>TECHNOLOGIES UTILISÉES</h4>
+                <div id="gallery-tech" class="project-tech"></div>
+            </aside>
+        </div>
+        <div id="gallery-thumbs" class="gallery-thumbs"></div>
+    </div>
+
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <script src="script.js"></script>
+    <script src="galerie-donnees.js"></script>
+    <script src="galerie.js"></script>
 </body>
 </html>
