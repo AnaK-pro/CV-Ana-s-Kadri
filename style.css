@@ -565,11 +565,18 @@ header {
 
 /* Compétences */
 .skills-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    gap: 2rem;
-    /* Chaque carte ne prend que la hauteur de son contenu (pas d'espace vide sous « Automatisation »). */
-    align-items: start;
+    /* Disposition « mur » (masonry) en colonnes : les cartes de compétences, de
+       hauteurs très différentes, se replacent sans laisser de grand espace vide. */
+    display: block;
+    column-width: 300px;
+    column-gap: 2rem;
+}
+
+.skills-grid .skill-category {
+    width: 100%;
+    margin: 0 0 2rem;
+    break-inside: avoid;
+    -webkit-column-break-inside: avoid;
 }
 
 .skill-category h3 {
