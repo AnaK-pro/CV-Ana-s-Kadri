@@ -1544,6 +1544,19 @@ footer {
        sur html/body (voir plus bas), donc plus de défilement horizontal. */
     .spaceship-img { width: 52px; }
     .meteorite-icon { width: 48px; }
+    /* Zone de tap agrandie autour des petites décorations mouvantes, et tap
+       garanti sur toute la surface (y compris les pixels transparents du PNG). */
+    .spaceship, .meteorite {
+        padding: 14px;
+        pointer-events: auto;
+        cursor: pointer;
+        touch-action: manipulation;
+    }
+    .spaceship *, .meteorite * { pointer-events: none; }
+    .spaceship .spaceship-tooltip, .spaceship.is-open .spaceship-tooltip,
+    .meteorite .meteorite-tooltip, .meteorite.is-open .meteorite-tooltip { pointer-events: auto; }
+    .spaceship.is-open .cv-download-trigger,
+    .meteorite.is-open .cv-download-trigger { pointer-events: auto; }
     /* Au tap (classe .is-open posée par le JS), on fige la décoration et on
        affiche son infobulle — contact pour la fusée, CV pour la comète.
        L'infobulle est recentrée au milieu de l'écran pour rester lisible,

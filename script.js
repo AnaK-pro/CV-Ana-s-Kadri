@@ -231,24 +231,33 @@ function initSectionLinks() {
 // Sur mobile (pas de survol) : tap pour ouvrir/fermer l'infobulle de la fusée
 // (contact) et de la comète (téléchargement du CV).
 function initDecorationsTap() {
-    const decors = document.querySelectorAll('.spaceship, .meteorite');
+    const decors = Array.from(document.querySelectorAll('.spaceship, .meteorite'));
     if (!decors.length) return;
 
+    function fermerTout() {
+        decors.forEach(d => d.classList.remove('is-open'));
+    }
+
+    function basculer(decor, e) {
+        // Ne pas intercepter le tap sur le bouton de téléchargement.
+        if (e.target.closest('.cv-download-trigger')) return;
+        e.preventDefault();
+        e.stopPropagation();
+        const ouvert = decor.classList.contains('is-open');
+        fermerTout();
+        if (!ouvert) decor.classList.add('is-open');
+    }
+
     decors.forEach(decor => {
-        decor.addEventListener('click', (e) => {
-            // Ne pas intercepter le clic sur le bouton de téléchargement.
-            if (e.target.closest('.cv-download-trigger')) return;
-            e.stopPropagation();
-            const ouvert = decor.classList.contains('is-open');
-            decors.forEach(d => d.classList.remove('is-open'));
-            if (!ouvert) decor.classList.add('is-open');
-        });
+        // touchstart (mobile, cible mouvante) + click (desktop / fallback).
+        decor.addEventListener('touchstart', (e) => basculer(decor, e), { passive: false });
+        decor.addEventListener('click', (e) => basculer(decor, e));
     });
 
-    // Tap en dehors : on referme.
-    document.addEventListener('click', () => {
-        decors.forEach(d => d.classList.remove('is-open'));
-    });
+    // Tap / clic en dehors : on referme. stopPropagation ci-dessus empêche
+    // ce handler de se déclencher pour le tap sur la décoration elle-même.
+    document.addEventListener('touchstart', fermerTout, { passive: true });
+    document.addEventListener('click', fermerTout);
 }
 
 document.addEventListener('DOMContentLoaded', () => {
