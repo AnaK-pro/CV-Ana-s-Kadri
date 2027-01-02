@@ -568,6 +568,8 @@ header {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
     gap: 2rem;
+    /* Chaque carte ne prend que la hauteur de son contenu (pas d'espace vide sous « Automatisation »). */
+    align-items: start;
 }
 
 .skill-category h3 {
