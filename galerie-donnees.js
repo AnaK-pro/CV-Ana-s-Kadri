@@ -23,6 +23,8 @@ const GALERIES = {
                 'L\'écran permanent d\'AIANA, affiché sur l\'écran Raspberry Pi posé dans la maison : heure, météo, prochains passages STIB et trains, titres de l\'actualité, et au centre son visage 3D en hologramme qui respire, cligne des yeux et s\'anime quand elle parle.'),
             img('zoubida', 'zoubida-01-ecran', 'L\'écran d\'accueil',
                 'Tout se lit de loin : l\'heure, la météo du jour et des prochains jours, les transports en temps réel et les infos. Chaque widget (météo, STIB, trains, actualité…) est personnalisable : on choisit ceux qu\'on affiche et comment. On lui parle (« AIANA, le prochain métro ? »), on touche son visage ou on écrit dans le champ du bas.'),
+            img('zoubida', 'zoubida-09-mockup-ecran', 'En situation, sur l\'écran Raspberry Pi',
+                'L\'écran d\'accueil d\'AIANA tel qu\'il s\'affiche en continu sur l\'écran officiel Raspberry Pi posé dans la maison : heure, météo, transports et actualité autour de son visage 3D. En vignette, le vrai moniteur fixé au mur, alimenté par le Raspberry Pi 5.'),
             img('zoubida', 'zoubida-04-avatar-homme', 'Version homme de l\'avatar',
                 'Femme ou homme, à choisir : ici le visage 3D masculin, avec sa propre voix. Le genre, le prénom, la voix et la façon de parler se règlent d\'un clic.'),
             img('zoubida', 'zoubida-02-reglages', 'Réglages : Wi-Fi, cerveau en ligne, maison',
