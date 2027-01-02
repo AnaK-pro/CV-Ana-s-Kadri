@@ -1563,6 +1563,26 @@ footer {
         white-space: normal;
         z-index: 10000;
     }
+    /* Bouton « Télécharge mon CV » de la section FORMATION : sur mobile il
+       chevauchait le titre EDUCATION.LOG. On le place sous le titre, en pleine
+       largeur, comme un vrai bouton. */
+    .section-header {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .section-header .cv-download-icon {
+        position: static;
+        transform: none;
+        width: 100%;
+        margin-top: 0.8rem;
+        padding: 0.8rem 1rem;
+        font-size: 1rem;
+        box-sizing: border-box;
+    }
+    .section-header .cv-download-icon:hover {
+        transform: none;
+    }
 }
 
 /* Empêche tout défilement horizontal sur mobile, même dû à un élément en position fixe. */
