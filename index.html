@@ -35,9 +35,9 @@
             <div class="tooltip-content">
                 <h4>TÉLÉCHARGER MON CV</h4>
                 <p>Cliquez pour obtenir mon CV au format PDF</p>
-                <a href="Assets/cv2027.pdf" download="cv2027.pdf" class="download-btn">
+                <button type="button" class="download-btn cv-download-trigger" data-en="DOWNLOAD">
                     TÉLÉCHARGER
-                </a>
+                </button>
             </div>
         </div>
     </div>
@@ -206,9 +206,9 @@
             <section id="formation" class="section">
                 <div class="section-header">
                     <h2 data-en="&gt; EDUCATION.LOG">&gt; FORMATION.LOG</h2>
-                    <a href="Assets/cv2027.pdf" download="cv2027.pdf" class="cv-download-icon" title="Télécharger mon CV">
+                    <button type="button" class="cv-download-icon cv-download-trigger" title="Télécharger mon CV">
                         <span class="download-icon-text" data-en="Download my CV ">Télécharge mon CV </span>
-                    </a>
+                    </button>
                     <div class="loading-bar"></div>
                 </div>
                 <div class="timeline">
@@ -1343,9 +1343,23 @@
     </div>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Fenêtre : choix de la langue du CV avant téléchargement -->
+    <div id="cv-modal" class="cv-modal" role="dialog" aria-modal="true" aria-labelledby="cv-modal-title" aria-hidden="true">
+        <div class="cv-modal-box">
+            <button type="button" class="cv-modal-close" id="cv-modal-close" aria-label="Fermer">&times;</button>
+            <h3 id="cv-modal-title" data-en="Download my CV">Télécharger mon CV</h3>
+            <p data-en="In which language do you want the PDF?">Dans quelle langue voulez-vous le PDF ?</p>
+            <div class="cv-modal-choices">
+                <a class="cv-modal-btn" href="Assets/cv2027.pdf" download="CV_Anais_Kadri_2027_FR.pdf">Français</a>
+                <a class="cv-modal-btn" href="Assets/cv2027_en.pdf" download="CV_Anais_Kadri_2027_EN.pdf">English</a>
+            </div>
+        </div>
+    </div>
+
     <script src="script.js"></script>
     <script src="galerie-donnees.js"></script>
     <script src="galerie.js"></script>
     <script src="traduction.js"></script>
+    <script src="cv-telechargement.js"></script>
 </body>
 </html>
