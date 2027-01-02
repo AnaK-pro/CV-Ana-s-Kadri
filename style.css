@@ -1544,7 +1544,25 @@ footer {
        sur html/body (voir plus bas), donc plus de défilement horizontal. */
     .spaceship-img { width: 52px; }
     .meteorite-icon { width: 48px; }
-    .spaceship-tooltip, .meteorite-tooltip { display: none !important; }
+    /* Au tap (classe .is-open posée par le JS), on fige la décoration et on
+       affiche son infobulle — contact pour la fusée, CV pour la comète.
+       L'infobulle est recentrée au milieu de l'écran pour rester lisible,
+       où que la décoration se trouve dans son animation. */
+    .spaceship.is-open, .meteorite.is-open { animation-play-state: paused; z-index: 9999; }
+    .spaceship.is-open .spaceship-tooltip,
+    .meteorite.is-open .meteorite-tooltip {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        right: auto;
+        bottom: auto;
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 1;
+        pointer-events: auto;
+        max-width: 86vw;
+        white-space: normal;
+        z-index: 10000;
+    }
 }
 
 /* Empêche tout défilement horizontal sur mobile, même dû à un élément en position fixe. */

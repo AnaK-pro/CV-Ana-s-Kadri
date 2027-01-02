@@ -228,9 +228,33 @@ function initSectionLinks() {
     });
 }
 
+// Sur mobile (pas de survol) : tap pour ouvrir/fermer l'infobulle de la fusée
+// (contact) et de la comète (téléchargement du CV).
+function initDecorationsTap() {
+    const decors = document.querySelectorAll('.spaceship, .meteorite');
+    if (!decors.length) return;
+
+    decors.forEach(decor => {
+        decor.addEventListener('click', (e) => {
+            // Ne pas intercepter le clic sur le bouton de téléchargement.
+            if (e.target.closest('.cv-download-trigger')) return;
+            e.stopPropagation();
+            const ouvert = decor.classList.contains('is-open');
+            decors.forEach(d => d.classList.remove('is-open'));
+            if (!ouvert) decor.classList.add('is-open');
+        });
+    });
+
+    // Tap en dehors : on referme.
+    document.addEventListener('click', () => {
+        decors.forEach(d => d.classList.remove('is-open'));
+    });
+}
+
 document.addEventListener('DOMContentLoaded', () => {
     initAvatarSlideshow();
     initPortfolioFilters();
     initSkillsSearch();
     initSectionLinks();
+    initDecorationsTap();
 });
