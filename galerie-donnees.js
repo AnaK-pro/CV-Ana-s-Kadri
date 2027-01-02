@@ -116,7 +116,7 @@ const GALERIES = {
             img('guitigyn', 'gyn-13-planning-grossesse', 'Le planning de grossesse',
                 'À partir des dernières règles : terme calculé, frise des dix étapes (faites, planifiées, à programmer) et, pour chacune, la fenêtre recommandée, la date du rendez-vous et son état. La feuille s\'imprime pour la patiente en quatre langues.'),
             img('guitigyn', 'gyn-12-agenda-semaine', 'L\'agenda de la semaine',
-                'Une semaine de consultations bien remplie, par praticien : consultations de suivi, échographies, prises de sang à jeun, monitoring de terme… Un clic sur un créneau libre ajoute un rendez-vous ; tout se synchronise avec Outlook.'),
+                'Une semaine de consultations bien remplie, par praticien : consultations de suivi, échographies, prises de sang à jeun, monitoring de terme… Un clic sur un créneau libre ajoute un rendez-vous. L\'agenda se synchronise avec Outlook dans les deux sens : les rendez-vous pris en ligne (Doctor Anytime ou une autre plateforme) se déposent dans l\'agenda Outlook du praticien et apparaissent ici automatiquement, sans double saisie.'),
             img('guitigyn', 'gyn-17-agenda-suite', 'L\'agenda, semaine suivante',
                 'D\'une semaine à l\'autre, l\'agenda reste plein : le moteur de planification répartit les rendez-vous de grossesse sur les plages de chaque praticien, sans trous ni chevauchements.'),
             img('guitigyn', 'gyn-19-patientes', 'La base des patientes',
@@ -127,6 +127,8 @@ const GALERIES = {
                 'Une calculette visuelle : on glisse le curseur pour lire le terme et ce qu\'il faut faire à n\'importe quelle date.'),
             img('guitigyn', 'gyn-16-facturation', 'La facturation INAMI',
                 'Codes de nomenclature INAMI, honoraires, file « à envoyer » vers la mutuelle (eAttest) et export comptable.'),
+            img('guitigyn', 'gyn-20-parametres', 'Les paramètres : équipe et agendas Outlook',
+                'L\'administration gère l\'équipe, les durées de rendez-vous et les plages de chaque praticien. L\'agenda se synchronise avec Outlook dans les deux sens : les rendez-vous pris en ligne (Doctor Anytime ou une autre plateforme) se déposent dans l\'agenda Outlook du praticien et reviennent automatiquement dans le programme. Une « catégorie Outlook » par praticien distingue les consultations dans l\'agenda partagé.'),
         ],
     },
     guitiplan: {
