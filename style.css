@@ -1539,9 +1539,12 @@ footer {
     .featured-track { grid-template-columns: 1fr; }
     .software-track { grid-template-columns: 1fr; }
     .modal-content-3d { width: 95%; height: 90vh; }
-    /* Décorations animées en position fixe : masquées sur mobile (elles débordaient
-       à droite et provoquaient un défilement horizontal « tout collé à droite »). */
-    .spaceship, .meteorite { display: none !important; }
+    /* Décorations animées (fusée + comète « papier CV ») : conservées sur mobile,
+       mais réduites. Leur débordement éventuel est contenu par overflow-x: clip
+       sur html/body (voir plus bas), donc plus de défilement horizontal. */
+    .spaceship-img { width: 52px; }
+    .meteorite-icon { width: 48px; }
+    .spaceship-tooltip, .meteorite-tooltip { display: none !important; }
 }
 
 /* Empêche tout défilement horizontal sur mobile, même dû à un élément en position fixe. */
